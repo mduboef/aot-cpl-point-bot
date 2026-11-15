@@ -15,7 +15,7 @@ from env.pointbot_const import OBSTACLE, MODE, START_POS, END_POS
 DATA_DIR   = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 GREY_WEIGHT = 190.0
 DIST_WEIGHT = 1.0
-DEMO_TYPES  = [1,2,6]
+DEMO_TYPES  = [1,2]
 
 # maps the command-line split argument to the directory holding that split's demos
 SPLIT_DIRS = {

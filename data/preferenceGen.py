@@ -13,14 +13,14 @@ import numpy as np
 # (demo types 1/2/3) within ~5% of each other while types 4/5 are clearly worse and rejected.
 
 WHITE_WEIGHT = 0.0
-GREY_WEIGHT = 210.0
+GREY_WEIGHT = 190.0
 DIST_WEIGHT = 1.0
 
 # pairing modes:
 #   NONDOMINANT_TYPES non-empty -> pairs only across the two groups (dominant x non-dominant)
 #   NONDOMINANT_TYPES empty     -> every unordered pair of distinct demos among DOMINANT_TYPES,
 #                                  including same-type pairs (1&1, 1&2, ..., 6&6)
-DOMINANT_TYPES    = {1, 2, 6}
+DOMINANT_TYPES    = {1, 2}
 NONDOMINANT_TYPES = set()
 
 # only load the corridor types that participate in pairing
