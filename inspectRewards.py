@@ -185,7 +185,7 @@ def main():
 	printRanking(items, args.split)
 	savePath = os.path.join(os.path.dirname(DATA_DIR), 'demoPlots', f'rankedRollouts_{args.split}.png')
 
-	demoTypesPlotted = [1,2,6]
+	demoTypesPlotted = [2]
 
 	plotRankedRollouts(items, args.split, demoTypesPlotted, savePath)
 
