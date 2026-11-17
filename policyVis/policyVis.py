@@ -15,7 +15,8 @@
 # top-right corner cell. because the two dims are independent and clipping is per component, the
 # cell probabilities are exact: P(cell) = Px(column) * Py(row), with the outer bins extended to ±inf.
 #
-# the state is 4D (x, vx, y, vy), so velocity also changes the policy: use the vx / vy sliders.
+# the state is (x, vx, y, vy) (+ an in_grey flag computed from (x, y) when USE_GREY_FLAG is on),
+# so velocity also changes the policy: use the vx / vy sliders.
 #
 # keys:  n = toggle color normalization (per-state max  <->  fixed absolute log scale)
 #        r = reset velocity to 0
@@ -36,7 +37,8 @@ scriptDir = os.path.dirname(os.path.abspath(__file__))
 repoRoot  = os.path.dirname(scriptDir)
 sys.path.insert(0, repoRoot)
 
-from env.pointbot_const import OBSTACLE, MODE, START_POS, END_POS, GOAL_THRESH, MAX_FORCE, AIR_RESIST
+from env.pointbot_const import OBSTACLE, MODE, START_POS, END_POS, GOAL_THRESH, MAX_FORCE, AIR_RESIST, OBS_DIM
+from env.pointbot import addGreyFlag
 from mlp import MLPGaussianActor
 from plotRollouts import drawObstacles
 
@@ -57,16 +59,17 @@ def loadPolicy(modelName):
 		available = sorted(os.listdir(os.path.join(scriptDir, 'models')))
 		sys.exit(f'no policy found at {policyPath}\navailable models:\n  ' + '\n  '.join(available))
 	# same architecture used in train.py
-	policy = MLPGaussianActor(obs_dim=4, act_dim=2, hidden_sizes=(256, 256), activation=nn.Tanh)
+	policy = MLPGaussianActor(obs_dim=OBS_DIM, act_dim=2, hidden_sizes=(256, 256), activation=nn.Tanh)
 	policy.load_state_dict(torch.load(policyPath, map_location='cpu'))
 	policy.eval()
 	return policy
 
 
 def policyParams(policy, state):
-	# returns (mu, std) of the Gaussian action distribution at state = (x, vx, y, vy)
+	# returns (mu, std) of the Gaussian action distribution at state = (x, vx, y, vy);
+	# the in_grey flag is appended from (x, y) when the env uses it (USE_GREY_FLAG)
 	with torch.no_grad():
-		pi = policy._distribution(torch.as_tensor(state, dtype=torch.float32))
+		pi = policy._distribution(torch.as_tensor(addGreyFlag(state), dtype=torch.float32))
 	return pi.mean.numpy().astype(float), pi.stddev.numpy().astype(float)
 
 

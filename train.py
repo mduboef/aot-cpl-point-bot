@@ -6,7 +6,8 @@ import torch.nn as nn
 import matplotlib.pyplot as plt
 from torch.utils.tensorboard import SummaryWriter
 
-from env.pointbot import PointBot
+from env.pointbot import PointBot, addGreyFlag
+from env.pointbot_const import USE_GREY_FLAG
 from mlp import MLPGaussianActor
 from algos.bc import trainBC
 from algos.cpl import trainCPL
@@ -111,6 +112,15 @@ def main():
 	with open(prefPathTest, 'rb') as f:
 		prefDataTest = pickle.load(f)
 	print(f'loaded {len(prefDataTest)} preference pairs')
+
+	# stored demo states are raw (x, vx, y, vy); append the in_grey flag in memory so every
+	# consumer (BC, CPL, pAOT, uAOT, evaluation, TensorBoard) sees the same observations as
+	# the env returns during rollouts. the .pkl files on disk are left untouched.
+	for pair in prefDataTrain + prefDataTest:
+		pair['pos_states'] = addGreyFlag(pair['pos_states'])
+		pair['neg_states'] = addGreyFlag(pair['neg_states'])
+	if USE_GREY_FLAG:
+		print('in_grey flag appended to demo states (obs = x, vx, y, vy, in_grey)')
 
 
 	# initialize environment

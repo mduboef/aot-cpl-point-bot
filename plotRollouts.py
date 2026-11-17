@@ -51,7 +51,8 @@ def computeStats(states, actions):
 	obstacle = OBSTACLE[MODE]
 	obsSteps = sum(1 for s in trimmed if obstacle.in_obs((s[0], s[2]), 0))
 	cumReward = sum(
-		-(np.linalg.norm(np.subtract(GOAL_STATE, s)) + COLLISION_COST * obstacle(s))
+		# s[:4] drops the in_grey flag (if present) so this matches the env's 4D step cost
+		-(np.linalg.norm(np.subtract(GOAL_STATE, s[:4])) + COLLISION_COST * obstacle(s))
 		for s in trimmed[:-1]  # T-1 rewards, one per action step
 	)
 	return T, obsSteps, cumReward

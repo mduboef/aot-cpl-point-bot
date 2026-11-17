@@ -13,6 +13,12 @@ AIR_RESIST = 0.2
 COLLISION_COST = 0
 MODE = 7
 
+# when True, the policy's observation is (x, vx, y, vy, in_grey): a binary flag that is 1
+# when (x, y) lies inside any OBSTACLE[MODE] block. it's computed from the position, so the
+# stored 4D demo states are augmented at load time (see env.pointbot.addGreyFlag)
+USE_GREY_FLAG = True
+OBS_DIM = 5 if USE_GREY_FLAG else 4
+
 OBSTACLE = {
 	1: ComplexObstacle([[[-1000, -999], [-1000, -999]]]),
 	2: ComplexObstacle([[[-90, -20], [-20, 50]]]),

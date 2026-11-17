@@ -6,8 +6,23 @@ from gym.spaces import Box
 from .pointbot_const import (
 	START_STATE, GOAL_STATE, END_POS, GOAL_THRESH,
 	MAX_FORCE, HORIZON, NOISE_SCALE, AIR_RESIST, COLLISION_COST,
-	MODE, OBSTACLE,
+	MODE, OBSTACLE, USE_GREY_FLAG, OBS_DIM,
 )
+
+
+# addGreyFlag
+# Turns raw (x, vx, y, vy) states into policy observations. With USE_GREY_FLAG it appends
+# in_grey = 1.0 if (x, y) is inside any obstacle block, else 0.0, as column 4; otherwise it
+# returns the states unchanged. Works on one state (4,) or a batch (T, 4).
+# Already-augmented input (last dim == 5) is returned as is, so calling it twice is safe.
+def addGreyFlag(states):
+	states = np.asarray(states, dtype=float)
+	if not USE_GREY_FLAG or states.shape[-1] == OBS_DIM:
+		return states
+	flat = states.reshape(-1, states.shape[-1])
+	obstacle = OBSTACLE[MODE]
+	inGrey = np.array([float(obstacle.in_obs((s[0], s[2]), 0)) for s in flat])
+	return np.concatenate([flat, inGrey[:, None]], axis=1).reshape(*states.shape[:-1], OBS_DIM)
 
 
 def processAction(a):
@@ -38,7 +53,9 @@ class PointBot(Env, utils.EzPickle):
 		self.horizon = HORIZON
 		self._max_episode_steps = HORIZON
 		self.action_space = Box(-np.ones(2) * MAX_FORCE, np.ones(2) * MAX_FORCE)
-		self.observation_space = Box(-np.ones(4) * np.inf, np.ones(4) * np.inf)
+		# observations may carry the in_grey flag (see addGreyFlag); self.state stays the raw
+		# 4D (x, vx, y, vy) used by the dynamics, reward, and goal check
+		self.observation_space = Box(-np.ones(OBS_DIM) * np.inf, np.ones(OBS_DIM) * np.inf)
 		self.mode = MODE
 		self.obstacle = OBSTACLE[MODE]
 		self.startState = np.array(START_STATE, dtype=float)
@@ -57,7 +74,7 @@ class PointBot(Env, utils.EzPickle):
 			self.obsTime += 1
 		goalReached = np.linalg.norm(np.array([self.state[0], self.state[2]]) - np.array(END_POS)) <= GOAL_THRESH
 		self.done = self.time >= HORIZON or goalReached
-		return self.state, reward, self.done, {}
+		return addGreyFlag(self.state), reward, self.done, {}
 
 	def augmentFeature(self, state):
 		point = (state[0], state[2])
@@ -80,7 +97,7 @@ class PointBot(Env, utils.EzPickle):
 		self.hist = [self.state.copy()]
 		initDist = np.linalg.norm(np.subtract(END_POS, self.state[[0, 2]]))
 		self.feature = [0, 1, initDist]
-		return self.state
+		return addGreyFlag(self.state)
 
 	def _nextState(self, s, a):
 		return self.A.dot(s) + self.B.dot(a) + NOISE_SCALE * np.random.randn(len(s))
@@ -116,7 +133,8 @@ class PointBotTeacher:
 			elif i < HORIZON * 2 / 3:
 				action = [0.0, -0.5]
 			else:
-				action = self._expertControl(obs, i)
+				# LQR gains act on the raw 4D state, not the (possibly flagged) observation
+				action = self._expertControl(self.env.state, i)
 			if i < noiseIdx:
 				action = (np.array(action) + np.random.normal(0, noiseStd, 2)).tolist()
 			A.append(action)
