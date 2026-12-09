@@ -1,0 +1,19 @@
+train split: 164 demos type 1: 136, type 2: 8, type 6: 20
+
+labelling                               P(2 beats 1)  P(6 beats 1)  P(6 beats 2)   median gap 2-1 median gap 6-1
+return γ=1 (original)                          49.8%          0.0%          0.0%                9          -4618
+return γ=1                                     49.8%          0.0%          0.0%                9          -4618
+advantage γ=1 (SAC mean)                       51.7%          0.0%          0.0%             -226          -5055
+  advantage, SAC_1.0_1 only                    51.1%          0.1%          0.0%             -216          -4995
+  advantage, SAC_1.0_2 only                    50.8%          0.0%          0.0%             -262          -5148
+
+type 2 demos: percentile rank among type 1+2 demos (100 = best)
+  demo                                          return γ=1            return γ=1         advantage γ=1
+  features_states_actions_0.pkl                        43%                   43%                   29%
+  features_states_actions_1.pkl                        56%                   56%                   35%
+  features_states_actions_11.pkl                       72%                   72%                   83%
+  features_states_actions_14.pkl                       74%                   74%                   94%
+  features_states_actions_15.pkl                       27%                   27%                   22%
+  features_states_actions_2.pkl                        24%                   24%                   37%
+  features_states_actions_3.pkl                        48%                   48%                   20%
+  features_states_actions_9.pkl                        55%                   55%                   93%

@@ -1,0 +1,30 @@
+# SAC on PointBot (MODE 7) with the annotator reward -(190 * grey + dist), see SAC/annotatorEnv.py
+total_steps: 300000      # env steps
+random_steps: 5000       # uniform-random actions before the actor takes over
+update_after: 5000       # gradient updates start once this many env steps are collected
+update_every: 1          # gradient updates per env step
+batch_size: 256
+buffer_size: 1000000
+
+gamma: 1.0               # SAC discount (= label γ). the goal is terminal and all rewards are negative, so
+                         # γ = 1 is well posed; use 0.999 if Q estimates drift (see q/mean in TensorBoard)
+tau: 0.005               # Polyak averaging rate for the target critics
+lr: 0.0003
+hidden_sizes: [256, 256]
+init_alpha: 0.1          # starting temperature (auto-tuned toward target_entropy = -act_dim)
+reward_scale: 100.0      # rewards are divided by this for training (per-step rewards are ~-50 to -450)
+
+# seed the replay buffer with every Good/Optimal demo (all types, train + test splits) scored with
+# the annotator reward, so the critic is trained on the routes we later evaluate it on, not just
+# the route SAC itself settles on. off-policy SAC can learn from these transitions directly.
+seed_with_demos: true
+demo_types: [1, 2, 3, 4, 5, 6]
+# > 0: demos live in their own buffer and make up this share of every batch (keeps the critic
+# accurate on routes SAC itself never takes). 0: demos are mixed into the main buffer (first runs)
+demo_batch_fraction: 0.25
+
+eval_interval: 5000      # deterministic eval rollouts + checkpoint every this many env steps
+n_eval_rollouts: 10
+log_interval: 1000
+seed: 0
+torch_threads: 4

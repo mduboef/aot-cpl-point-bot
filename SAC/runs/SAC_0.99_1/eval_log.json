@@ -1,0 +1,482 @@
+[
+  {
+    "return": -20553.878970359663,
+    "return_std": 108.67828537001667,
+    "length": 100.0,
+    "grey_steps": 0.0,
+    "goal_rate": 0.0,
+    "step": 5000
+  },
+  {
+    "return": -13185.862812310359,
+    "return_std": 120.94258677753712,
+    "length": 100.0,
+    "grey_steps": 11.5,
+    "goal_rate": 0.0,
+    "step": 10000
+  },
+  {
+    "return": -8419.198966280817,
+    "return_std": 231.35990219212783,
+    "length": 55.8,
+    "grey_steps": 10.2,
+    "goal_rate": 1.0,
+    "step": 15000
+  },
+  {
+    "return": -7902.260778156333,
+    "return_std": 170.3430151904715,
+    "length": 63.9,
+    "grey_steps": 3.0,
+    "goal_rate": 1.0,
+    "step": 20000
+  },
+  {
+    "return": -8380.03218405159,
+    "return_std": 194.89629610993447,
+    "length": 64.5,
+    "grey_steps": 6.1,
+    "goal_rate": 1.0,
+    "step": 25000
+  },
+  {
+    "return": -8082.312859708951,
+    "return_std": 94.64741837536965,
+    "length": 48.7,
+    "grey_steps": 10.1,
+    "goal_rate": 1.0,
+    "step": 30000
+  },
+  {
+    "return": -8055.907310125962,
+    "return_std": 425.4061982917677,
+    "length": 65.9,
+    "grey_steps": 4.2,
+    "goal_rate": 1.0,
+    "step": 35000
+  },
+  {
+    "return": -7966.992111895961,
+    "return_std": 309.94396570945923,
+    "length": 62.9,
+    "grey_steps": 4.3,
+    "goal_rate": 1.0,
+    "step": 40000
+  },
+  {
+    "return": -7694.335427916647,
+    "return_std": 68.14901231356902,
+    "length": 65.0,
+    "grey_steps": 0.2,
+    "goal_rate": 1.0,
+    "step": 45000
+  },
+  {
+    "return": -8090.457239323065,
+    "return_std": 40.171057387278644,
+    "length": 67.2,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 50000
+  },
+  {
+    "return": -7657.144645140319,
+    "return_std": 77.40232092576565,
+    "length": 64.6,
+    "grey_steps": 0.6,
+    "goal_rate": 1.0,
+    "step": 55000
+  },
+  {
+    "return": -7799.629138575532,
+    "return_std": 48.211641043815895,
+    "length": 66.0,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 60000
+  },
+  {
+    "return": -7545.7344196023505,
+    "return_std": 37.13194059778246,
+    "length": 64.1,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 65000
+  },
+  {
+    "return": -7567.159134253544,
+    "return_std": 89.0524199704015,
+    "length": 64.2,
+    "grey_steps": 0.2,
+    "goal_rate": 1.0,
+    "step": 70000
+  },
+  {
+    "return": -7534.18900670206,
+    "return_std": 53.62489083232808,
+    "length": 64.3,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 75000
+  },
+  {
+    "return": -7538.2863780014695,
+    "return_std": 111.31713290694493,
+    "length": 63.5,
+    "grey_steps": 0.4,
+    "goal_rate": 1.0,
+    "step": 80000
+  },
+  {
+    "return": -7583.847518790239,
+    "return_std": 43.69728932877652,
+    "length": 64.2,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 85000
+  },
+  {
+    "return": -7502.965599130975,
+    "return_std": 68.15089946325438,
+    "length": 63.9,
+    "grey_steps": 0.1,
+    "goal_rate": 1.0,
+    "step": 90000
+  },
+  {
+    "return": -7500.71056682081,
+    "return_std": 54.02561373651207,
+    "length": 64.2,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 95000
+  },
+  {
+    "return": -7531.569782622675,
+    "return_std": 101.71250973080767,
+    "length": 63.3,
+    "grey_steps": 0.4,
+    "goal_rate": 1.0,
+    "step": 100000
+  },
+  {
+    "return": -7493.174494010627,
+    "return_std": 111.99449407903478,
+    "length": 63.4,
+    "grey_steps": 0.3,
+    "goal_rate": 1.0,
+    "step": 105000
+  },
+  {
+    "return": -7552.9116873048115,
+    "return_std": 102.91960476155124,
+    "length": 64.0,
+    "grey_steps": 0.2,
+    "goal_rate": 1.0,
+    "step": 110000
+  },
+  {
+    "return": -7584.2474954755035,
+    "return_std": 132.64266724420858,
+    "length": 63.8,
+    "grey_steps": 0.4,
+    "goal_rate": 1.0,
+    "step": 115000
+  },
+  {
+    "return": -7507.355617731277,
+    "return_std": 40.62546388218249,
+    "length": 63.9,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 120000
+  },
+  {
+    "return": -7504.292242823498,
+    "return_std": 91.96566814311248,
+    "length": 64.1,
+    "grey_steps": 0.2,
+    "goal_rate": 1.0,
+    "step": 125000
+  },
+  {
+    "return": -7479.446664788457,
+    "return_std": 56.65605095790038,
+    "length": 63.7,
+    "grey_steps": 0.2,
+    "goal_rate": 1.0,
+    "step": 130000
+  },
+  {
+    "return": -7547.521719852504,
+    "return_std": 91.80630877032448,
+    "length": 63.6,
+    "grey_steps": 0.6,
+    "goal_rate": 1.0,
+    "step": 135000
+  },
+  {
+    "return": -7488.916361626523,
+    "return_std": 119.23409858941646,
+    "length": 63.4,
+    "grey_steps": 0.3,
+    "goal_rate": 1.0,
+    "step": 140000
+  },
+  {
+    "return": -7486.872112380052,
+    "return_std": 96.49314881673205,
+    "length": 63.8,
+    "grey_steps": 0.3,
+    "goal_rate": 1.0,
+    "step": 145000
+  },
+  {
+    "return": -7510.029970952072,
+    "return_std": 68.06536773132585,
+    "length": 64.5,
+    "grey_steps": 0.1,
+    "goal_rate": 1.0,
+    "step": 150000
+  },
+  {
+    "return": -7612.304149516984,
+    "return_std": 147.6178422953835,
+    "length": 63.6,
+    "grey_steps": 1.1,
+    "goal_rate": 1.0,
+    "step": 155000
+  },
+  {
+    "return": -7517.695561905641,
+    "return_std": 114.22158357172488,
+    "length": 64.0,
+    "grey_steps": 0.4,
+    "goal_rate": 1.0,
+    "step": 160000
+  },
+  {
+    "return": -7543.047994403719,
+    "return_std": 61.978828575394715,
+    "length": 63.7,
+    "grey_steps": 0.9,
+    "goal_rate": 1.0,
+    "step": 165000
+  },
+  {
+    "return": -7499.561862922322,
+    "return_std": 119.81473095395653,
+    "length": 64.2,
+    "grey_steps": 0.5,
+    "goal_rate": 1.0,
+    "step": 170000
+  },
+  {
+    "return": -7498.401176291438,
+    "return_std": 67.43291286794904,
+    "length": 63.9,
+    "grey_steps": 0.6,
+    "goal_rate": 1.0,
+    "step": 175000
+  },
+  {
+    "return": -7524.682804299834,
+    "return_std": 108.98907536802544,
+    "length": 64.3,
+    "grey_steps": 0.3,
+    "goal_rate": 1.0,
+    "step": 180000
+  },
+  {
+    "return": -7541.6513729476455,
+    "return_std": 44.67698431008617,
+    "length": 64.3,
+    "grey_steps": 0.9,
+    "goal_rate": 1.0,
+    "step": 185000
+  },
+  {
+    "return": -7498.5801389200105,
+    "return_std": 54.744663097989836,
+    "length": 64.4,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 190000
+  },
+  {
+    "return": -7471.960913432024,
+    "return_std": 94.25790354112559,
+    "length": 64.4,
+    "grey_steps": 0.1,
+    "goal_rate": 1.0,
+    "step": 195000
+  },
+  {
+    "return": -7443.871913567357,
+    "return_std": 49.48682084245358,
+    "length": 63.8,
+    "grey_steps": 0.1,
+    "goal_rate": 1.0,
+    "step": 200000
+  },
+  {
+    "return": -7479.4974375911015,
+    "return_std": 87.70379185986077,
+    "length": 63.7,
+    "grey_steps": 0.2,
+    "goal_rate": 1.0,
+    "step": 205000
+  },
+  {
+    "return": -7483.341892818929,
+    "return_std": 42.14702148935337,
+    "length": 64.5,
+    "grey_steps": 0.1,
+    "goal_rate": 1.0,
+    "step": 210000
+  },
+  {
+    "return": -7439.630410358147,
+    "return_std": 87.1268191625883,
+    "length": 63.9,
+    "grey_steps": 0.2,
+    "goal_rate": 1.0,
+    "step": 215000
+  },
+  {
+    "return": -7483.822470438696,
+    "return_std": 50.648728473914986,
+    "length": 64.0,
+    "grey_steps": 0.1,
+    "goal_rate": 1.0,
+    "step": 220000
+  },
+  {
+    "return": -7496.647328114372,
+    "return_std": 96.06616213271926,
+    "length": 64.1,
+    "grey_steps": 0.3,
+    "goal_rate": 1.0,
+    "step": 225000
+  },
+  {
+    "return": -7482.709907277965,
+    "return_std": 42.54085830897546,
+    "length": 64.1,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 230000
+  },
+  {
+    "return": -7465.293195604316,
+    "return_std": 41.508549805831336,
+    "length": 64.3,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 235000
+  },
+  {
+    "return": -7466.305410905059,
+    "return_std": 85.35923782692784,
+    "length": 63.8,
+    "grey_steps": 0.4,
+    "goal_rate": 1.0,
+    "step": 240000
+  },
+  {
+    "return": -7489.532214894449,
+    "return_std": 53.11336793690438,
+    "length": 64.2,
+    "grey_steps": 0.1,
+    "goal_rate": 1.0,
+    "step": 245000
+  },
+  {
+    "return": -7480.7265527448835,
+    "return_std": 94.87843500804485,
+    "length": 63.9,
+    "grey_steps": 0.4,
+    "goal_rate": 1.0,
+    "step": 250000
+  },
+  {
+    "return": -7477.004189406647,
+    "return_std": 115.47841991610255,
+    "length": 63.8,
+    "grey_steps": 0.2,
+    "goal_rate": 1.0,
+    "step": 255000
+  },
+  {
+    "return": -7445.780232409283,
+    "return_std": 120.72105303995006,
+    "length": 63.6,
+    "grey_steps": 0.4,
+    "goal_rate": 1.0,
+    "step": 260000
+  },
+  {
+    "return": -7512.649501211602,
+    "return_std": 103.18216082135802,
+    "length": 63.6,
+    "grey_steps": 0.6,
+    "goal_rate": 1.0,
+    "step": 265000
+  },
+  {
+    "return": -7450.517231149242,
+    "return_std": 68.18656090456003,
+    "length": 63.7,
+    "grey_steps": 0.4,
+    "goal_rate": 1.0,
+    "step": 270000
+  },
+  {
+    "return": -7447.8154484609595,
+    "return_std": 44.17986989915745,
+    "length": 63.9,
+    "grey_steps": 0.0,
+    "goal_rate": 1.0,
+    "step": 275000
+  },
+  {
+    "return": -7480.287032739443,
+    "return_std": 93.11741247928492,
+    "length": 63.8,
+    "grey_steps": 0.8,
+    "goal_rate": 1.0,
+    "step": 280000
+  },
+  {
+    "return": -7402.293988629644,
+    "return_std": 73.36806831117741,
+    "length": 63.6,
+    "grey_steps": 0.1,
+    "goal_rate": 1.0,
+    "step": 285000
+  },
+  {
+    "return": -7487.973830305766,
+    "return_std": 85.72546718892207,
+    "length": 63.9,
+    "grey_steps": 0.6,
+    "goal_rate": 1.0,
+    "step": 290000
+  },
+  {
+    "return": -7434.028677177254,
+    "return_std": 61.71490595707134,
+    "length": 63.7,
+    "grey_steps": 0.3,
+    "goal_rate": 1.0,
+    "step": 295000
+  },
+  {
+    "return": -7483.943215326163,
+    "return_std": 87.56073481920582,
+    "length": 64.1,
+    "grey_steps": 0.3,
+    "goal_rate": 1.0,
+    "step": 300000
+  }
+]

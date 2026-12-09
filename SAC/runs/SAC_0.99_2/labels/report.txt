@@ -1,0 +1,44 @@
+SAC checkpoint: SAC/runs/SAC_0.99_2/sac.pt  (γ_SAC = 0.99, α = 0.0507, reward_scale = 100.0)
+label score: Σ_t 0.99^t A_t   (V from 256 sampled actions per state)
+
+=== train: 164 demos, 13366 pairs ===
+  flipped vs return labels: 2247 (16.81%)   ties dropped: 0
+  (undiscounted Σ A would flip 2263 (16.93%))
+  rank corr per demo: annotator reward vs score 0.835, discounted return vs score 0.830
+  sanity, per step: corr(A_critic, α log π_SAC) = 0.398   mean A = -7.1, mean α log π = -313.6
+  per-type mean score (mean annotator reward):
+    type 1:        0.5   (   -8514.5)   n=136
+    type 2:     -393.3   (   -8387.7)   n=8
+    type 6:    -2580.9   (  -13111.8)   n=20
+  (pos_type, neg_type): return labels -> advantage labels
+    (1, 1):   9180 ->   9180
+    (1, 2):    546 ->    884
+    (1, 6):   2719 ->   2704
+    (2, 1):    542 ->    204
+    (2, 2):     28 ->     28
+    (2, 6):    160 ->    160
+    (6, 1):      1 ->     16
+    (6, 6):    190 ->    190
+  preferred-set share by type: type 1: 93.1% -> 95.5%, type 2: 5.5% -> 2.9%, type 6: 1.4% -> 1.5%
+  saved -> SAC/runs/SAC_0.99_2/labels/trainPreferences190_adv.pkl
+
+=== test: 164 demos, 13366 pairs ===
+  flipped vs return labels: 2128 (15.92%)   ties dropped: 0
+  (undiscounted Σ A would flip 2115 (15.82%))
+  rank corr per demo: annotator reward vs score 0.841, discounted return vs score 0.841
+  sanity, per step: corr(A_critic, α log π_SAC) = 0.363   mean A = -8.0, mean α log π = -319.7
+  per-type mean score (mean annotator reward):
+    type 1:      -66.2   (   -8582.1)   n=136
+    type 2:     -537.1   (   -8605.1)   n=8
+    type 6:    -2466.9   (  -12651.4)   n=20
+  (pos_type, neg_type): return labels -> advantage labels
+    (1, 1):   9180 ->   9180
+    (1, 2):    638 ->    881
+    (1, 6):   2696 ->   2656
+    (2, 1):    450 ->    207
+    (2, 2):     28 ->     28
+    (2, 6):    160 ->    160
+    (6, 1):     24 ->     64
+    (6, 6):    190 ->    190
+  preferred-set share by type: type 1: 93.6% -> 95.1%, type 2: 4.8% -> 3.0%, type 6: 1.6% -> 1.9%
+  saved -> SAC/runs/SAC_0.99_2/labels/testPreferences190_adv.pkl
