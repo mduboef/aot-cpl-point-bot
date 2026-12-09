@@ -1,0 +1,405 @@
+nohup: ignoring input
+2026-12-09 12:25:34.893143: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-09 12:25:35.206149: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-09 12:25:35.301257: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-09 12:25:35.335751: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-09 12:25:35.560335: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-09 12:25:43.253548: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/mnt/c/users/mdubo/code/.local/lib/python3.10/site-packages/gym/spaces/box.py:127: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  logger.warn(f"Box bound precision lowered by casting to {self.dtype}")
+run dir: /mnt/c/users/mdubo/code/cplAOTPointBot/cpl_aot_point_bot/SAC/runs/SAC_1.0_2
+loaded 362 demos (25194 transitions) into the own buffer, 25% of every batch
+step    5000  ep_return(last 20)    -29331  q     0.10  alpha 0.1000  entropy   1.32  (1s)
+  eval @ 5000: return -21304  goal 0.00  len 100.0  grey 0.0
+step    6000  ep_return(last 20)    -29679  q   -12.45  alpha 0.0742  entropy   1.12  (14s)
+step    7000  ep_return(last 20)    -21686  q   -22.65  alpha 0.0591  entropy  -0.24  (28s)
+step    8000  ep_return(last 20)    -14165  q   -28.97  alpha 0.0514  entropy  -1.51  (42s)
+step    9000  ep_return(last 20)    -12137  q   -34.84  alpha 0.0503  entropy  -2.14  (56s)
+step   10000  ep_return(last 20)    -11438  q   -43.01  alpha 0.0557  entropy  -2.84  (71s)
+  eval @ 10000: return -10950  goal 0.00  len 100.0  grey 3.8
+step   11000  ep_return(last 20)    -11156  q   -40.82  alpha 0.0642  entropy  -2.11  (86s)
+step   12000  ep_return(last 20)    -11467  q   -45.94  alpha 0.0709  entropy  -2.17  (100s)
+step   13000  ep_return(last 20)    -11531  q   -45.41  alpha 0.0757  entropy  -2.15  (114s)
+step   14000  ep_return(last 20)    -11427  q   -50.69  alpha 0.0888  entropy  -1.93  (128s)
+step   15000  ep_return(last 20)     -9925  q   -49.62  alpha 0.1017  entropy  -2.05  (143s)
+  eval @ 15000: return -9005  goal 1.00  len 63.9  grey 11.3
+step   16000  ep_return(last 20)     -9636  q   -49.64  alpha 0.1121  entropy  -1.93  (158s)
+step   17000  ep_return(last 20)    -10077  q   -46.99  alpha 0.1144  entropy  -1.80  (175s)
+step   18000  ep_return(last 20)     -9847  q   -48.68  alpha 0.1134  entropy  -1.99  (190s)
+step   19000  ep_return(last 20)     -9753  q   -50.83  alpha 0.1168  entropy  -2.08  (205s)
+step   20000  ep_return(last 20)     -9701  q   -51.18  alpha 0.1172  entropy  -2.05  (219s)
+  eval @ 20000: return -9606  goal 0.00  len 100.0  grey 13.7
+step   21000  ep_return(last 20)     -9431  q   -50.86  alpha 0.1180  entropy  -1.94  (234s)
+step   22000  ep_return(last 20)     -9168  q   -49.91  alpha 0.1204  entropy  -2.15  (248s)
+step   23000  ep_return(last 20)     -9020  q   -48.30  alpha 0.1131  entropy  -2.22  (261s)
+step   24000  ep_return(last 20)     -8978  q   -49.41  alpha 0.1111  entropy  -1.89  (275s)
+step   25000  ep_return(last 20)     -8879  q   -48.09  alpha 0.1042  entropy  -2.16  (290s)
+  eval @ 25000: return -8923  goal 0.00  len 100.0  grey 14.9
+step   26000  ep_return(last 20)     -8678  q   -45.39  alpha 0.0994  entropy  -1.88  (304s)
+step   27000  ep_return(last 20)     -8394  q   -45.34  alpha 0.0968  entropy  -2.18  (318s)
+step   28000  ep_return(last 20)     -8317  q   -44.76  alpha 0.0975  entropy  -2.05  (333s)
+step   29000  ep_return(last 20)     -8297  q   -45.31  alpha 0.1009  entropy  -1.85  (347s)
+step   30000  ep_return(last 20)     -8318  q   -47.06  alpha 0.1041  entropy  -2.02  (362s)
+  eval @ 30000: return -8272  goal 1.00  len 47.2  grey 12.4
+step   31000  ep_return(last 20)     -8372  q   -48.57  alpha 0.1050  entropy  -2.17  (376s)
+step   32000  ep_return(last 20)     -8198  q   -43.46  alpha 0.1056  entropy  -1.97  (390s)
+step   33000  ep_return(last 20)     -8245  q   -47.43  alpha 0.1071  entropy  -2.01  (404s)
+step   34000  ep_return(last 20)     -8188  q   -46.02  alpha 0.1077  entropy  -1.97  (418s)
+step   35000  ep_return(last 20)     -8122  q   -44.71  alpha 0.1089  entropy  -1.83  (432s)
+  eval @ 35000: return -8048  goal 1.00  len 41.2  grey 16.0
+step   36000  ep_return(last 20)     -8155  q   -45.39  alpha 0.1122  entropy  -1.89  (446s)
+step   37000  ep_return(last 20)     -8144  q   -48.23  alpha 0.1136  entropy  -2.10  (460s)
+step   38000  ep_return(last 20)     -8192  q   -42.32  alpha 0.1100  entropy  -1.59  (474s)
+step   39000  ep_return(last 20)     -8144  q   -44.93  alpha 0.1068  entropy  -1.87  (489s)
+step   40000  ep_return(last 20)     -8249  q   -42.49  alpha 0.1077  entropy  -2.13  (506s)
+  eval @ 40000: return -8027  goal 1.00  len 40.2  grey 16.4
+step   41000  ep_return(last 20)     -8209  q   -45.75  alpha 0.1047  entropy  -1.85  (522s)
+step   42000  ep_return(last 20)     -8245  q   -42.06  alpha 0.1041  entropy  -1.97  (537s)
+step   43000  ep_return(last 20)     -8145  q   -48.20  alpha 0.1043  entropy  -2.19  (553s)
+step   44000  ep_return(last 20)     -8255  q   -42.70  alpha 0.1023  entropy  -1.79  (568s)
+step   45000  ep_return(last 20)     -8198  q   -44.10  alpha 0.1010  entropy  -1.96  (584s)
+  eval @ 45000: return -8163  goal 1.00  len 45.2  grey 13.4
+step   46000  ep_return(last 20)     -8273  q   -44.48  alpha 0.1006  entropy  -2.38  (599s)
+step   47000  ep_return(last 20)     -8199  q   -42.28  alpha 0.0988  entropy  -2.11  (614s)
+step   48000  ep_return(last 20)     -8254  q   -43.59  alpha 0.0995  entropy  -1.96  (628s)
+step   49000  ep_return(last 20)     -8293  q   -43.20  alpha 0.0994  entropy  -1.87  (643s)
+step   50000  ep_return(last 20)     -8180  q   -42.25  alpha 0.0962  entropy  -1.91  (657s)
+  eval @ 50000: return -8163  goal 1.00  len 43.0  grey 15.0
+step   51000  ep_return(last 20)     -8153  q   -39.84  alpha 0.0957  entropy  -2.13  (671s)
+step   52000  ep_return(last 20)     -8202  q   -43.27  alpha 0.0958  entropy  -2.01  (685s)
+step   53000  ep_return(last 20)     -8164  q   -44.04  alpha 0.0960  entropy  -1.89  (699s)
+step   54000  ep_return(last 20)     -8239  q   -41.49  alpha 0.0967  entropy  -2.08  (716s)
+step   55000  ep_return(last 20)     -8193  q   -44.21  alpha 0.0954  entropy  -2.01  (731s)
+  eval @ 55000: return -8111  goal 1.00  len 43.3  grey 14.5
+step   56000  ep_return(last 20)     -8125  q   -43.44  alpha 0.0946  entropy  -1.93  (746s)
+step   57000  ep_return(last 20)     -8098  q   -41.85  alpha 0.0951  entropy  -1.88  (762s)
+step   58000  ep_return(last 20)     -8099  q   -46.62  alpha 0.0949  entropy  -2.23  (779s)
+step   59000  ep_return(last 20)     -8107  q   -45.20  alpha 0.0935  entropy  -2.19  (794s)
+step   60000  ep_return(last 20)     -8066  q   -45.48  alpha 0.0937  entropy  -2.14  (809s)
+  eval @ 60000: return -7956  goal 1.00  len 45.9  grey 11.6
+step   61000  ep_return(last 20)     -8170  q   -44.59  alpha 0.0934  entropy  -2.01  (824s)
+step   62000  ep_return(last 20)     -8044  q   -41.05  alpha 0.0933  entropy  -2.10  (839s)
+step   63000  ep_return(last 20)     -8079  q   -42.26  alpha 0.0923  entropy  -2.25  (855s)
+step   64000  ep_return(last 20)     -8031  q   -38.19  alpha 0.0910  entropy  -1.89  (870s)
+step   65000  ep_return(last 20)     -8066  q   -43.85  alpha 0.0912  entropy  -2.00  (886s)
+  eval @ 65000: return -7836  goal 1.00  len 45.7  grey 11.1
+step   66000  ep_return(last 20)     -8054  q   -44.58  alpha 0.0913  entropy  -2.10  (901s)
+step   67000  ep_return(last 20)     -8037  q   -40.44  alpha 0.0912  entropy  -2.04  (916s)
+step   68000  ep_return(last 20)     -8097  q   -41.10  alpha 0.0913  entropy  -1.79  (932s)
+step   69000  ep_return(last 20)     -8050  q   -38.12  alpha 0.0904  entropy  -1.88  (947s)
+step   70000  ep_return(last 20)     -8014  q   -38.90  alpha 0.0907  entropy  -1.93  (962s)
+  eval @ 70000: return -7977  goal 1.00  len 45.5  grey 12.0
+step   71000  ep_return(last 20)     -8034  q   -44.16  alpha 0.0896  entropy  -2.07  (977s)
+step   72000  ep_return(last 20)     -8045  q   -41.87  alpha 0.0882  entropy  -2.10  (994s)
+step   73000  ep_return(last 20)     -7941  q   -41.44  alpha 0.0888  entropy  -1.90  (1011s)
+step   74000  ep_return(last 20)     -8046  q   -40.84  alpha 0.0874  entropy  -1.99  (1028s)
+step   75000  ep_return(last 20)     -7919  q   -39.88  alpha 0.0873  entropy  -2.12  (1045s)
+  eval @ 75000: return -7991  goal 1.00  len 45.2  grey 12.4
+step   76000  ep_return(last 20)     -8030  q   -41.78  alpha 0.0888  entropy  -2.27  (1063s)
+step   77000  ep_return(last 20)     -7986  q   -38.53  alpha 0.0879  entropy  -1.88  (1083s)
+step   78000  ep_return(last 20)     -7996  q   -42.98  alpha 0.0877  entropy  -2.03  (1100s)
+step   79000  ep_return(last 20)     -8030  q   -38.19  alpha 0.0868  entropy  -2.00  (1114s)
+step   80000  ep_return(last 20)     -7937  q   -40.10  alpha 0.0869  entropy  -2.00  (1128s)
+  eval @ 80000: return -7841  goal 1.00  len 45.9  grey 10.8
+step   81000  ep_return(last 20)     -8015  q   -37.99  alpha 0.0862  entropy  -1.78  (1142s)
+step   82000  ep_return(last 20)     -7963  q   -40.72  alpha 0.0871  entropy  -2.23  (1157s)
+step   83000  ep_return(last 20)     -8043  q   -44.21  alpha 0.0871  entropy  -2.22  (1172s)
+step   84000  ep_return(last 20)     -8004  q   -39.36  alpha 0.0868  entropy  -1.65  (1186s)
+step   85000  ep_return(last 20)     -7960  q   -36.94  alpha 0.0869  entropy  -2.03  (1201s)
+  eval @ 85000: return -7943  goal 1.00  len 44.8  grey 12.3
+step   86000  ep_return(last 20)     -7981  q   -40.87  alpha 0.0857  entropy  -1.84  (1216s)
+step   87000  ep_return(last 20)     -7979  q   -40.13  alpha 0.0856  entropy  -2.08  (1230s)
+step   88000  ep_return(last 20)     -7945  q   -39.32  alpha 0.0848  entropy  -1.96  (1245s)
+step   89000  ep_return(last 20)     -8025  q   -40.06  alpha 0.0862  entropy  -1.76  (1260s)
+step   90000  ep_return(last 20)     -7914  q   -40.98  alpha 0.0860  entropy  -1.92  (1275s)
+  eval @ 90000: return -7851  goal 1.00  len 44.9  grey 11.7
+step   91000  ep_return(last 20)     -8033  q   -39.54  alpha 0.0852  entropy  -2.16  (1290s)
+step   92000  ep_return(last 20)     -8004  q   -40.65  alpha 0.0841  entropy  -2.11  (1305s)
+step   93000  ep_return(last 20)     -7979  q   -38.83  alpha 0.0845  entropy  -1.89  (1320s)
+step   94000  ep_return(last 20)     -7918  q   -42.46  alpha 0.0848  entropy  -2.11  (1335s)
+step   95000  ep_return(last 20)     -7999  q   -42.70  alpha 0.0843  entropy  -2.00  (1351s)
+  eval @ 95000: return -7806  goal 1.00  len 45.1  grey 11.3
+step   96000  ep_return(last 20)     -7984  q   -40.18  alpha 0.0839  entropy  -2.09  (1366s)
+step   97000  ep_return(last 20)     -7987  q   -41.75  alpha 0.0830  entropy  -2.06  (1381s)
+step   98000  ep_return(last 20)     -7973  q   -39.29  alpha 0.0837  entropy  -1.78  (1396s)
+step   99000  ep_return(last 20)     -8017  q   -42.83  alpha 0.0827  entropy  -1.76  (1412s)
+step  100000  ep_return(last 20)     -7949  q   -43.77  alpha 0.0825  entropy  -2.29  (1427s)
+  eval @ 100000: return -7820  goal 1.00  len 44.2  grey 12.3
+step  101000  ep_return(last 20)     -7984  q   -40.54  alpha 0.0829  entropy  -1.99  (1442s)
+step  102000  ep_return(last 20)     -7970  q   -39.58  alpha 0.0831  entropy  -1.96  (1457s)
+step  103000  ep_return(last 20)     -7953  q   -40.63  alpha 0.0825  entropy  -2.04  (1472s)
+step  104000  ep_return(last 20)     -7970  q   -41.14  alpha 0.0818  entropy  -2.17  (1487s)
+step  105000  ep_return(last 20)     -8028  q   -39.77  alpha 0.0806  entropy  -2.06  (1502s)
+  eval @ 105000: return -7852  goal 1.00  len 45.6  grey 11.1
+step  106000  ep_return(last 20)     -8016  q   -37.74  alpha 0.0824  entropy  -1.54  (1518s)
+step  107000  ep_return(last 20)     -7992  q   -40.77  alpha 0.0809  entropy  -2.10  (1533s)
+step  108000  ep_return(last 20)     -7939  q   -38.48  alpha 0.0821  entropy  -1.92  (1549s)
+step  109000  ep_return(last 20)     -7972  q   -41.57  alpha 0.0824  entropy  -1.84  (1564s)
+step  110000  ep_return(last 20)     -7994  q   -40.36  alpha 0.0830  entropy  -1.97  (1579s)
+  eval @ 110000: return -7831  goal 1.00  len 45.2  grey 11.3
+step  111000  ep_return(last 20)     -7938  q   -40.76  alpha 0.0809  entropy  -2.03  (1594s)
+step  112000  ep_return(last 20)     -7886  q   -41.27  alpha 0.0809  entropy  -1.99  (1609s)
+step  113000  ep_return(last 20)     -7907  q   -41.88  alpha 0.0823  entropy  -1.80  (1624s)
+step  114000  ep_return(last 20)     -7917  q   -39.75  alpha 0.0824  entropy  -2.16  (1639s)
+step  115000  ep_return(last 20)     -7978  q   -39.31  alpha 0.0825  entropy  -1.93  (1654s)
+  eval @ 115000: return -7828  goal 1.00  len 45.2  grey 11.2
+step  116000  ep_return(last 20)     -8024  q   -40.72  alpha 0.0827  entropy  -1.94  (1669s)
+step  117000  ep_return(last 20)     -7933  q   -40.71  alpha 0.0817  entropy  -1.98  (1684s)
+step  118000  ep_return(last 20)     -8000  q   -41.27  alpha 0.0843  entropy  -2.18  (1699s)
+step  119000  ep_return(last 20)     -7944  q   -39.16  alpha 0.0838  entropy  -2.26  (1714s)
+step  120000  ep_return(last 20)     -7969  q   -39.89  alpha 0.0829  entropy  -1.97  (1730s)
+  eval @ 120000: return -7819  goal 1.00  len 45.5  grey 11.1
+step  121000  ep_return(last 20)     -7902  q   -40.49  alpha 0.0831  entropy  -2.06  (1745s)
+step  122000  ep_return(last 20)     -7939  q   -42.34  alpha 0.0825  entropy  -2.08  (1760s)
+step  123000  ep_return(last 20)     -7965  q   -42.09  alpha 0.0833  entropy  -1.93  (1775s)
+step  124000  ep_return(last 20)     -7994  q   -38.83  alpha 0.0825  entropy  -2.10  (1790s)
+step  125000  ep_return(last 20)     -7946  q   -41.36  alpha 0.0823  entropy  -1.97  (1805s)
+  eval @ 125000: return -7823  goal 1.00  len 45.6  grey 10.9
+step  126000  ep_return(last 20)     -7975  q   -39.90  alpha 0.0822  entropy  -2.00  (1819s)
+step  127000  ep_return(last 20)     -8003  q   -41.92  alpha 0.0837  entropy  -2.01  (1834s)
+step  128000  ep_return(last 20)     -7940  q   -40.16  alpha 0.0827  entropy  -2.12  (1849s)
+step  129000  ep_return(last 20)     -7890  q   -39.88  alpha 0.0833  entropy  -1.89  (1864s)
+step  130000  ep_return(last 20)     -7936  q   -41.89  alpha 0.0815  entropy  -1.86  (1879s)
+  eval @ 130000: return -7962  goal 1.00  len 45.9  grey 11.6
+step  131000  ep_return(last 20)     -7925  q   -40.87  alpha 0.0829  entropy  -1.80  (1895s)
+step  132000  ep_return(last 20)     -7940  q   -38.11  alpha 0.0804  entropy  -1.74  (1910s)
+step  133000  ep_return(last 20)     -7922  q   -42.03  alpha 0.0804  entropy  -2.15  (1924s)
+step  134000  ep_return(last 20)     -7955  q   -42.20  alpha 0.0793  entropy  -2.05  (1939s)
+step  135000  ep_return(last 20)     -7923  q   -38.56  alpha 0.0801  entropy  -1.90  (1955s)
+  eval @ 135000: return -7884  goal 1.00  len 45.8  grey 11.0
+step  136000  ep_return(last 20)     -7939  q   -39.68  alpha 0.0803  entropy  -2.05  (1971s)
+step  137000  ep_return(last 20)     -7963  q   -39.24  alpha 0.0805  entropy  -2.12  (1987s)
+step  138000  ep_return(last 20)     -7906  q   -37.67  alpha 0.0810  entropy  -2.03  (2002s)
+step  139000  ep_return(last 20)     -7954  q   -38.72  alpha 0.0806  entropy  -1.92  (2018s)
+step  140000  ep_return(last 20)     -7908  q   -40.80  alpha 0.0796  entropy  -2.19  (2034s)
+  eval @ 140000: return -7779  goal 1.00  len 45.8  grey 10.8
+step  141000  ep_return(last 20)     -7919  q   -40.03  alpha 0.0790  entropy  -2.23  (2050s)
+step  142000  ep_return(last 20)     -7933  q   -38.33  alpha 0.0788  entropy  -2.03  (2066s)
+step  143000  ep_return(last 20)     -7943  q   -38.56  alpha 0.0801  entropy  -2.00  (2081s)
+step  144000  ep_return(last 20)     -7887  q   -39.81  alpha 0.0804  entropy  -2.18  (2097s)
+step  145000  ep_return(last 20)     -7955  q   -38.23  alpha 0.0809  entropy  -2.00  (2113s)
+  eval @ 145000: return -7895  goal 1.00  len 46.1  grey 11.3
+step  146000  ep_return(last 20)     -7904  q   -41.04  alpha 0.0804  entropy  -1.93  (2129s)
+step  147000  ep_return(last 20)     -7975  q   -37.76  alpha 0.0811  entropy  -2.11  (2145s)
+step  148000  ep_return(last 20)     -7854  q   -39.36  alpha 0.0808  entropy  -1.87  (2161s)
+step  149000  ep_return(last 20)     -7931  q   -39.95  alpha 0.0806  entropy  -1.90  (2176s)
+step  150000  ep_return(last 20)     -7938  q   -39.54  alpha 0.0809  entropy  -2.12  (2192s)
+  eval @ 150000: return -7758  goal 1.00  len 45.8  grey 10.8
+step  151000  ep_return(last 20)     -7939  q   -36.60  alpha 0.0795  entropy  -1.96  (2208s)
+step  152000  ep_return(last 20)     -7908  q   -38.71  alpha 0.0800  entropy  -1.93  (2223s)
+step  153000  ep_return(last 20)     -7929  q   -41.20  alpha 0.0784  entropy  -2.15  (2239s)
+step  154000  ep_return(last 20)     -7904  q   -38.24  alpha 0.0800  entropy  -1.93  (2254s)
+step  155000  ep_return(last 20)     -7916  q   -38.08  alpha 0.0793  entropy  -2.06  (2270s)
+  eval @ 155000: return -7824  goal 1.00  len 46.2  grey 10.7
+step  156000  ep_return(last 20)     -7926  q   -39.89  alpha 0.0804  entropy  -2.03  (2285s)
+step  157000  ep_return(last 20)     -7956  q   -35.74  alpha 0.0799  entropy  -1.99  (2301s)
+step  158000  ep_return(last 20)     -7920  q   -39.40  alpha 0.0803  entropy  -1.92  (2316s)
+step  159000  ep_return(last 20)     -7895  q   -40.01  alpha 0.0806  entropy  -1.96  (2332s)
+step  160000  ep_return(last 20)     -7893  q   -40.03  alpha 0.0797  entropy  -1.74  (2347s)
+  eval @ 160000: return -7926  goal 1.00  len 46.0  grey 11.5
+step  161000  ep_return(last 20)     -7912  q   -42.32  alpha 0.0803  entropy  -2.09  (2363s)
+step  162000  ep_return(last 20)     -7883  q   -36.84  alpha 0.0784  entropy  -1.86  (2378s)
+step  163000  ep_return(last 20)     -7903  q   -39.28  alpha 0.0801  entropy  -1.90  (2393s)
+step  164000  ep_return(last 20)     -7935  q   -37.59  alpha 0.0798  entropy  -2.02  (2409s)
+step  165000  ep_return(last 20)     -7950  q   -40.27  alpha 0.0807  entropy  -1.96  (2424s)
+  eval @ 165000: return -7765  goal 1.00  len 46.4  grey 10.4
+step  166000  ep_return(last 20)     -7904  q   -39.09  alpha 0.0799  entropy  -2.14  (2440s)
+step  167000  ep_return(last 20)     -7880  q   -41.92  alpha 0.0800  entropy  -1.91  (2455s)
+step  168000  ep_return(last 20)     -7925  q   -37.73  alpha 0.0799  entropy  -1.73  (2471s)
+step  169000  ep_return(last 20)     -7880  q   -39.40  alpha 0.0809  entropy  -2.14  (2486s)
+step  170000  ep_return(last 20)     -7967  q   -42.67  alpha 0.0795  entropy  -1.94  (2502s)
+  eval @ 170000: return -7749  goal 1.00  len 45.8  grey 10.5
+step  171000  ep_return(last 20)     -7912  q   -36.67  alpha 0.0794  entropy  -2.00  (2517s)
+step  172000  ep_return(last 20)     -7887  q   -39.93  alpha 0.0795  entropy  -2.18  (2532s)
+step  173000  ep_return(last 20)     -7878  q   -39.64  alpha 0.0794  entropy  -1.72  (2548s)
+step  174000  ep_return(last 20)     -7847  q   -39.21  alpha 0.0797  entropy  -1.99  (2563s)
+step  175000  ep_return(last 20)     -7880  q   -40.98  alpha 0.0785  entropy  -1.95  (2578s)
+  eval @ 175000: return -7741  goal 1.00  len 46.1  grey 10.3
+step  176000  ep_return(last 20)     -7860  q   -37.15  alpha 0.0797  entropy  -1.91  (2594s)
+step  177000  ep_return(last 20)     -7841  q   -40.23  alpha 0.0785  entropy  -2.24  (2610s)
+step  178000  ep_return(last 20)     -7868  q   -36.27  alpha 0.0804  entropy  -1.79  (2626s)
+step  179000  ep_return(last 20)     -7855  q   -38.98  alpha 0.0800  entropy  -2.01  (2642s)
+step  180000  ep_return(last 20)     -7877  q   -38.83  alpha 0.0792  entropy  -2.13  (2657s)
+  eval @ 180000: return -7721  goal 1.00  len 46.4  grey 10.1
+step  181000  ep_return(last 20)     -7856  q   -42.15  alpha 0.0816  entropy  -1.95  (2673s)
+step  182000  ep_return(last 20)     -7904  q   -36.18  alpha 0.0798  entropy  -1.99  (2688s)
+step  183000  ep_return(last 20)     -7894  q   -39.98  alpha 0.0810  entropy  -1.91  (2704s)
+step  184000  ep_return(last 20)     -7900  q   -41.10  alpha 0.0805  entropy  -2.26  (2719s)
+step  185000  ep_return(last 20)     -7873  q   -37.69  alpha 0.0810  entropy  -2.16  (2734s)
+  eval @ 185000: return -7743  goal 1.00  len 45.9  grey 10.4
+step  186000  ep_return(last 20)     -7880  q   -38.67  alpha 0.0806  entropy  -2.00  (2749s)
+step  187000  ep_return(last 20)     -7895  q   -38.77  alpha 0.0788  entropy  -1.85  (2764s)
+step  188000  ep_return(last 20)     -7882  q   -39.39  alpha 0.0804  entropy  -2.02  (2779s)
+step  189000  ep_return(last 20)     -7876  q   -37.56  alpha 0.0808  entropy  -2.08  (2794s)
+step  190000  ep_return(last 20)     -7894  q   -39.78  alpha 0.0795  entropy  -2.02  (2809s)
+  eval @ 190000: return -7726  goal 1.00  len 46.4  grey 10.0
+step  191000  ep_return(last 20)     -7880  q   -40.69  alpha 0.0791  entropy  -1.98  (2824s)
+step  192000  ep_return(last 20)     -7893  q   -38.41  alpha 0.0786  entropy  -1.93  (2839s)
+step  193000  ep_return(last 20)     -7901  q   -39.89  alpha 0.0790  entropy  -2.02  (2855s)
+step  194000  ep_return(last 20)     -7869  q   -40.43  alpha 0.0788  entropy  -2.21  (2871s)
+step  195000  ep_return(last 20)     -7874  q   -41.50  alpha 0.0793  entropy  -2.09  (2887s)
+  eval @ 195000: return -7723  goal 1.00  len 46.4  grey 9.9
+step  196000  ep_return(last 20)     -7855  q   -37.75  alpha 0.0789  entropy  -1.92  (2902s)
+step  197000  ep_return(last 20)     -7901  q   -37.90  alpha 0.0790  entropy  -1.82  (2918s)
+step  198000  ep_return(last 20)     -7867  q   -37.93  alpha 0.0782  entropy  -2.02  (2934s)
+step  199000  ep_return(last 20)     -7859  q   -37.88  alpha 0.0785  entropy  -1.84  (2949s)
+step  200000  ep_return(last 20)     -7854  q   -38.93  alpha 0.0785  entropy  -2.02  (2964s)
+  eval @ 200000: return -7743  goal 1.00  len 46.3  grey 10.1
+step  201000  ep_return(last 20)     -7901  q   -36.43  alpha 0.0764  entropy  -1.88  (2980s)
+step  202000  ep_return(last 20)     -7881  q   -40.87  alpha 0.0773  entropy  -1.99  (2996s)
+step  203000  ep_return(last 20)     -7893  q   -39.46  alpha 0.0776  entropy  -1.99  (3011s)
+step  204000  ep_return(last 20)     -8233  q   -38.85  alpha 0.0791  entropy  -1.85  (3027s)
+step  205000  ep_return(last 20)     -9244  q   -37.35  alpha 0.0782  entropy  -1.86  (3042s)
+  eval @ 205000: return -7764  goal 1.00  len 46.5  grey 10.0
+step  206000  ep_return(last 20)     -8222  q   -39.21  alpha 0.0779  entropy  -1.99  (3058s)
+step  207000  ep_return(last 20)     -7838  q   -37.35  alpha 0.0771  entropy  -1.98  (3074s)
+step  208000  ep_return(last 20)     -7846  q   -38.80  alpha 0.0792  entropy  -2.19  (3089s)
+step  209000  ep_return(last 20)     -8460  q   -40.79  alpha 0.0761  entropy  -2.14  (3105s)
+step  210000  ep_return(last 20)     -8180  q   -40.17  alpha 0.0842  entropy  -2.20  (3120s)
+  eval @ 210000: return -7979  goal 1.00  len 64.3  grey 2.6
+step  211000  ep_return(last 20)     -8364  q   -35.55  alpha 0.0858  entropy  -1.94  (3136s)
+step  212000  ep_return(last 20)     -8394  q   -40.77  alpha 0.0861  entropy  -2.11  (3152s)
+step  213000  ep_return(last 20)     -8234  q   -37.08  alpha 0.0798  entropy  -1.96  (3167s)
+step  214000  ep_return(last 20)     -8067  q   -34.94  alpha 0.0715  entropy  -2.03  (3183s)
+step  215000  ep_return(last 20)     -7912  q   -39.76  alpha 0.0679  entropy  -1.93  (3199s)
+  eval @ 215000: return -7798  goal 1.00  len 48.1  grey 9.0
+step  216000  ep_return(last 20)     -7931  q   -38.91  alpha 0.0689  entropy  -2.16  (3215s)
+step  217000  ep_return(last 20)     -7889  q   -39.33  alpha 0.0715  entropy  -2.09  (3230s)
+step  218000  ep_return(last 20)     -7904  q   -37.61  alpha 0.0742  entropy  -1.95  (3246s)
+step  219000  ep_return(last 20)     -7880  q   -39.31  alpha 0.0760  entropy  -1.84  (3261s)
+step  220000  ep_return(last 20)     -7861  q   -38.34  alpha 0.0759  entropy  -2.04  (3277s)
+  eval @ 220000: return -7782  goal 1.00  len 46.3  grey 10.1
+step  221000  ep_return(last 20)     -7840  q   -41.58  alpha 0.0754  entropy  -1.87  (3293s)
+step  222000  ep_return(last 20)     -7883  q   -38.46  alpha 0.0769  entropy  -1.94  (3309s)
+step  223000  ep_return(last 20)     -7874  q   -38.94  alpha 0.0776  entropy  -1.92  (3324s)
+step  224000  ep_return(last 20)     -7877  q   -37.78  alpha 0.0782  entropy  -1.76  (3340s)
+step  225000  ep_return(last 20)     -7853  q   -38.91  alpha 0.0783  entropy  -1.86  (3355s)
+  eval @ 225000: return -7692  goal 1.00  len 46.1  grey 10.1
+step  226000  ep_return(last 20)     -7887  q   -42.60  alpha 0.0770  entropy  -2.18  (3371s)
+step  227000  ep_return(last 20)     -7859  q   -40.79  alpha 0.0782  entropy  -1.87  (3388s)
+step  228000  ep_return(last 20)     -7840  q   -36.64  alpha 0.0784  entropy  -1.92  (3403s)
+step  229000  ep_return(last 20)     -7920  q   -37.84  alpha 0.0783  entropy  -2.20  (3419s)
+step  230000  ep_return(last 20)     -7814  q   -38.33  alpha 0.0775  entropy  -2.09  (3435s)
+  eval @ 230000: return -7769  goal 1.00  len 46.9  grey 9.5
+step  231000  ep_return(last 20)     -7860  q   -35.77  alpha 0.0777  entropy  -1.92  (3451s)
+step  232000  ep_return(last 20)     -7839  q   -39.72  alpha 0.0764  entropy  -1.93  (3466s)
+step  233000  ep_return(last 20)     -7890  q   -38.04  alpha 0.0771  entropy  -1.91  (3482s)
+step  234000  ep_return(last 20)     -7886  q   -37.91  alpha 0.0779  entropy  -2.02  (3497s)
+step  235000  ep_return(last 20)     -7846  q   -35.45  alpha 0.0767  entropy  -1.90  (3513s)
+  eval @ 235000: return -7744  goal 1.00  len 46.9  grey 9.6
+step  236000  ep_return(last 20)     -7929  q   -38.43  alpha 0.0773  entropy  -1.98  (3528s)
+step  237000  ep_return(last 20)     -7877  q   -37.79  alpha 0.0765  entropy  -1.86  (3543s)
+step  238000  ep_return(last 20)     -7835  q   -36.47  alpha 0.0770  entropy  -2.14  (3559s)
+step  239000  ep_return(last 20)     -7898  q   -38.72  alpha 0.0774  entropy  -2.12  (3574s)
+step  240000  ep_return(last 20)     -7815  q   -40.62  alpha 0.0763  entropy  -1.89  (3590s)
+  eval @ 240000: return -7707  goal 1.00  len 46.8  grey 9.2
+step  241000  ep_return(last 20)     -7832  q   -41.13  alpha 0.0766  entropy  -2.17  (3606s)
+step  242000  ep_return(last 20)     -7852  q   -36.86  alpha 0.0763  entropy  -1.89  (3621s)
+step  243000  ep_return(last 20)     -7862  q   -39.53  alpha 0.0759  entropy  -2.17  (3636s)
+step  244000  ep_return(last 20)     -7835  q   -41.19  alpha 0.0770  entropy  -1.97  (3652s)
+step  245000  ep_return(last 20)     -7938  q   -37.84  alpha 0.0768  entropy  -2.08  (3668s)
+  eval @ 245000: return -7747  goal 1.00  len 46.0  grey 10.1
+step  246000  ep_return(last 20)     -7899  q   -39.74  alpha 0.0766  entropy  -1.99  (3684s)
+step  247000  ep_return(last 20)     -7837  q   -38.11  alpha 0.0761  entropy  -1.88  (3699s)
+step  248000  ep_return(last 20)     -7863  q   -39.90  alpha 0.0765  entropy  -2.11  (3714s)
+step  249000  ep_return(last 20)     -7892  q   -36.80  alpha 0.0758  entropy  -1.90  (3730s)
+step  250000  ep_return(last 20)     -7869  q   -40.36  alpha 0.0762  entropy  -2.07  (3746s)
+  eval @ 250000: return -7730  goal 1.00  len 46.0  grey 10.2
+step  251000  ep_return(last 20)     -7866  q   -38.79  alpha 0.0754  entropy  -1.86  (3761s)
+step  252000  ep_return(last 20)     -7874  q   -37.23  alpha 0.0756  entropy  -1.99  (3776s)
+step  253000  ep_return(last 20)     -7829  q   -37.69  alpha 0.0757  entropy  -1.98  (3791s)
+step  254000  ep_return(last 20)     -7835  q   -39.40  alpha 0.0756  entropy  -2.16  (3806s)
+step  255000  ep_return(last 20)     -7844  q   -38.71  alpha 0.0761  entropy  -1.78  (3821s)
+  eval @ 255000: return -7730  goal 1.00  len 46.4  grey 9.9
+step  256000  ep_return(last 20)     -7821  q   -38.66  alpha 0.0754  entropy  -1.99  (3836s)
+step  257000  ep_return(last 20)     -7862  q   -34.99  alpha 0.0765  entropy  -1.99  (3851s)
+step  258000  ep_return(last 20)     -7820  q   -39.75  alpha 0.0759  entropy  -2.04  (3866s)
+step  259000  ep_return(last 20)     -7841  q   -38.67  alpha 0.0757  entropy  -2.12  (3881s)
+step  260000  ep_return(last 20)     -7865  q   -38.71  alpha 0.0756  entropy  -1.70  (3896s)
+  eval @ 260000: return -7777  goal 1.00  len 46.3  grey 10.3
+step  261000  ep_return(last 20)     -7864  q   -38.20  alpha 0.0763  entropy  -2.21  (3912s)
+step  262000  ep_return(last 20)     -7848  q   -35.81  alpha 0.0765  entropy  -1.82  (3927s)
+step  263000  ep_return(last 20)     -7859  q   -39.43  alpha 0.0760  entropy  -2.03  (3942s)
+step  264000  ep_return(last 20)     -7922  q   -38.73  alpha 0.0765  entropy  -2.10  (3957s)
+step  265000  ep_return(last 20)     -7833  q   -40.69  alpha 0.0747  entropy  -2.02  (3972s)
+  eval @ 265000: return -7714  goal 1.00  len 45.6  grey 10.7
+step  266000  ep_return(last 20)     -7837  q   -38.83  alpha 0.0755  entropy  -2.01  (3987s)
+step  267000  ep_return(last 20)     -7886  q   -41.44  alpha 0.0757  entropy  -2.07  (4002s)
+step  268000  ep_return(last 20)     -7843  q   -42.08  alpha 0.0754  entropy  -2.19  (4017s)
+step  269000  ep_return(last 20)     -7869  q   -40.59  alpha 0.0753  entropy  -2.02  (4033s)
+step  270000  ep_return(last 20)     -7825  q   -35.45  alpha 0.0746  entropy  -1.74  (4048s)
+  eval @ 270000: return -7798  goal 1.00  len 46.5  grey 10.2
+step  271000  ep_return(last 20)     -7855  q   -37.42  alpha 0.0751  entropy  -1.86  (4063s)
+step  272000  ep_return(last 20)     -7865  q   -40.74  alpha 0.0750  entropy  -2.02  (4079s)
+step  273000  ep_return(last 20)     -7817  q   -36.37  alpha 0.0740  entropy  -1.75  (4094s)
+step  274000  ep_return(last 20)     -7804  q   -39.09  alpha 0.0734  entropy  -2.02  (4109s)
+step  275000  ep_return(last 20)     -7849  q   -39.40  alpha 0.0746  entropy  -2.17  (4124s)
+  eval @ 275000: return -7744  goal 1.00  len 46.4  grey 10.0
+step  276000  ep_return(last 20)     -7851  q   -38.49  alpha 0.0754  entropy  -2.09  (4140s)
+step  277000  ep_return(last 20)     -7809  q   -37.88  alpha 0.0747  entropy  -1.89  (4155s)
+step  278000  ep_return(last 20)     -7800  q   -37.84  alpha 0.0745  entropy  -1.83  (4170s)
+step  279000  ep_return(last 20)     -7776  q   -39.64  alpha 0.0738  entropy  -2.09  (4185s)
+step  280000  ep_return(last 20)     -7827  q   -39.47  alpha 0.0731  entropy  -2.32  (4200s)
+  eval @ 280000: return -7706  goal 1.00  len 46.0  grey 10.1
+step  281000  ep_return(last 20)     -7858  q   -39.92  alpha 0.0734  entropy  -1.96  (4215s)
+step  282000  ep_return(last 20)     -7832  q   -36.64  alpha 0.0739  entropy  -1.95  (4230s)
+step  283000  ep_return(last 20)     -7868  q   -38.88  alpha 0.0732  entropy  -2.12  (4245s)
+step  284000  ep_return(last 20)     -7854  q   -36.13  alpha 0.0720  entropy  -1.94  (4260s)
+step  285000  ep_return(last 20)     -7844  q   -38.77  alpha 0.0738  entropy  -2.19  (4275s)
+  eval @ 285000: return -7691  goal 1.00  len 46.1  grey 9.9
+step  286000  ep_return(last 20)     -7807  q   -40.41  alpha 0.0726  entropy  -2.13  (4291s)
+step  287000  ep_return(last 20)     -7866  q   -37.73  alpha 0.0725  entropy  -1.93  (4306s)
+step  288000  ep_return(last 20)     -7859  q   -38.36  alpha 0.0730  entropy  -2.10  (4321s)
+step  289000  ep_return(last 20)     -7904  q   -37.69  alpha 0.0728  entropy  -1.92  (4336s)
+step  290000  ep_return(last 20)     -7843  q   -36.87  alpha 0.0726  entropy  -1.98  (4351s)
+  eval @ 290000: return -7773  goal 1.00  len 46.2  grey 10.2
+step  291000  ep_return(last 20)     -7791  q   -39.79  alpha 0.0722  entropy  -2.30  (4366s)
+step  292000  ep_return(last 20)     -7875  q   -37.30  alpha 0.0742  entropy  -1.98  (4382s)
+step  293000  ep_return(last 20)     -7801  q   -41.17  alpha 0.0720  entropy  -2.10  (4398s)
+step  294000  ep_return(last 20)     -7842  q   -38.74  alpha 0.0722  entropy  -1.96  (4420s)
+step  295000  ep_return(last 20)     -7833  q   -38.67  alpha 0.0724  entropy  -2.05  (4438s)
+  eval @ 295000: return -7757  goal 1.00  len 46.5  grey 10.1
+step  296000  ep_return(last 20)     -7895  q   -39.63  alpha 0.0716  entropy  -2.12  (4459s)
+step  297000  ep_return(last 20)     -7852  q   -37.65  alpha 0.0726  entropy  -1.84  (4478s)
+step  298000  ep_return(last 20)     -7841  q   -38.34  alpha 0.0726  entropy  -1.98  (4492s)
+step  299000  ep_return(last 20)     -7818  q   -37.88  alpha 0.0732  entropy  -2.10  (4505s)
+step  300000  ep_return(last 20)     -7869  q   -39.17  alpha 0.0722  entropy  -1.98  (4518s)
+  eval @ 300000: return -7757  goal 1.00  len 46.0  grey 10.3
+final eval (25 deterministic rollouts): {'return': -7747.2104413462475, 'return_std': 124.80644789208232, 'length': 46.04, 'grey_steps': 10.16, 'goal_rate': 1.0}
+
+=== SAC Rollouts (deterministic) ===
+  name   steps  obs_steps      reward
+  ----  ------  ---------  ----------
+  1         47         11     -5803.9
+  2         47         11     -5805.4
+  3         47         10     -5832.2
+  4         47         10     -5857.6
+  5         47         10     -5864.8
+  6         47         11     -5819.0
+  7         47         10     -5840.5
+  8         47         10     -5841.9
+  9         47         10     -5851.1
+  10        47         11     -5814.9
+  11        47          9     -5829.5
+  12        46          9     -5725.2
+  13        47          9     -5761.5
+  14        47         10     -5815.3
+  15        47         10     -5785.3
+  16        47         11     -5807.7
+  17        47         10     -5817.5
+  18        47         11     -5795.5
+  19        47         10     -5805.5
+  20        48         10     -5895.6
+  21        47         10     -5844.0
+  22        47         10     -5844.1
+  23        48         10     -5877.0
+  24        47         11     -5819.3
+  25        47         10     -5861.1
+
+  Avg reward: -5824.620514105347
+saved -> /mnt/c/users/mdubo/code/cplAOTPointBot/cpl_aot_point_bot/SAC/runs/SAC_1.0_2

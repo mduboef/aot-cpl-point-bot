@@ -82,7 +82,7 @@ def main():
 	parser.add_argument('-bias', '--bias', type=float, default=None)
 	# TEMP (step 6): optional preference dataset id, e.g. -data 180 trains on trainPreferences180.pkl,
 	# evaluates on testPreferences180.pkl, and uses models/REF_POLICY_180/ as π_ref
-	parser.add_argument('-data', '--dataset', type=int, default=None)
+	parser.add_argument('-data', '--dataset', type=str, default=None)
 	args = parser.parse_args()
 	dataSuffix = '' if args.dataset is None else str(args.dataset)
 
