@@ -1,0 +1,192 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794798158.729039  115048 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1794798158.894814  115048 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794798163.363543  115048 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+method: bc  device: cpu
+loaded 13366 preference pairs
+loaded 13366 preference pairs
+/usr/local/lib/python3.13/dist-packages/gym/spaces/box.py:127: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  logger.warn(f"Box bound precision lowered by casting to {self.dtype}")
+reference policy loaded from /content/aot-cpl-point-bot/models/REF_POLICY_190/policy.pt
+tensorboard logdir → /content/aot-cpl-point-bot/models/BC_190_1/tb
+evaluator: train split has 13366 pairs over 164 unique demos
+evaluator: test split has 13366 pairs over 164 unique demos
+
+--- Pure BC training of π_θ ---
+BC dataset: 1918673 (obs, action) pairs
+  step    500/50000  bc_loss: 0.9696
+  step   1000/50000  bc_loss: 0.8331
+  step   1500/50000  bc_loss: 0.6742
+  step   2000/50000  bc_loss: 0.5615
+  step   2500/50000  bc_loss: 0.5260
+  step   3000/50000  bc_loss: 0.4406
+  step   3500/50000  bc_loss: 0.4446
+  step   4000/50000  bc_loss: 0.2561
+  step   4500/50000  bc_loss: 0.2749
+  step   5000/50000  bc_loss: 0.1552
+  step   5500/50000  bc_loss: 0.0268
+  step   6000/50000  bc_loss: -0.0120
+  step   6500/50000  bc_loss: -0.1606
+  step   7000/50000  bc_loss: -0.0685
+  step   7500/50000  bc_loss: 0.1105
+  step   8000/50000  bc_loss: -0.2524
+  step   8500/50000  bc_loss: -0.3944
+  step   9000/50000  bc_loss: -0.1971
+  step   9500/50000  bc_loss: -0.2202
+  step  10000/50000  bc_loss: -0.4159
+  step  10500/50000  bc_loss: -0.3727
+  step  11000/50000  bc_loss: -0.3963
+  step  11500/50000  bc_loss: -0.3347
+  step  12000/50000  bc_loss: -0.6235
+  step  12500/50000  bc_loss: -0.5018
+  step  13000/50000  bc_loss: -0.5401
+  step  13500/50000  bc_loss: -0.5642
+  step  14000/50000  bc_loss: -0.5785
+  step  14500/50000  bc_loss: -0.2148
+  step  15000/50000  bc_loss: -0.6632
+  step  15500/50000  bc_loss: -0.4077
+  step  16000/50000  bc_loss: -0.4917
+  step  16500/50000  bc_loss: -0.3306
+  step  17000/50000  bc_loss: -0.6063
+  step  17500/50000  bc_loss: -0.5435
+  step  18000/50000  bc_loss: -0.2863
+  step  18500/50000  bc_loss: -0.4554
+  step  19000/50000  bc_loss: -0.4496
+  step  19500/50000  bc_loss: -0.4314
+  step  20000/50000  bc_loss: -0.5436
+  step  20500/50000  bc_loss: -0.4850
+  step  21000/50000  bc_loss: -0.5789
+  step  21500/50000  bc_loss: -0.5382
+  step  22000/50000  bc_loss: -0.3502
+  step  22500/50000  bc_loss: -0.1553
+  step  23000/50000  bc_loss: -0.5435
+  step  23500/50000  bc_loss: -0.3323
+  step  24000/50000  bc_loss: -0.3738
+  step  24500/50000  bc_loss: -0.6455
+  step  25000/50000  bc_loss: -0.7625
+  step  25500/50000  bc_loss: -0.0809
+  step  26000/50000  bc_loss: -0.5853
+  step  26500/50000  bc_loss: -0.7772
+  step  27000/50000  bc_loss: -0.5732
+  step  27500/50000  bc_loss: -0.4359
+  step  28000/50000  bc_loss: -0.7425
+  step  28500/50000  bc_loss: -0.6522
+  step  29000/50000  bc_loss: -0.6319
+  step  29500/50000  bc_loss: -0.3806
+  step  30000/50000  bc_loss: -0.7876
+  step  30500/50000  bc_loss: -0.5539
+  step  31000/50000  bc_loss: -0.5586
+  step  31500/50000  bc_loss: -0.5945
+  step  32000/50000  bc_loss: -0.5340
+  step  32500/50000  bc_loss: -0.6741
+  step  33000/50000  bc_loss: -0.5779
+  step  33500/50000  bc_loss: -0.6049
+  step  34000/50000  bc_loss: -0.4180
+  step  34500/50000  bc_loss: -0.7592
+  step  35000/50000  bc_loss: -0.4748
+  step  35500/50000  bc_loss: -0.5687
+  step  36000/50000  bc_loss: -0.4330
+  step  36500/50000  bc_loss: -0.2078
+  step  37000/50000  bc_loss: -0.3450
+  step  37500/50000  bc_loss: -0.5213
+  step  38000/50000  bc_loss: -0.6173
+  step  38500/50000  bc_loss: -0.4356
+  step  39000/50000  bc_loss: -0.3331
+  step  39500/50000  bc_loss: -0.7181
+  step  40000/50000  bc_loss: -0.7965
+  step  40500/50000  bc_loss: -0.3388
+  step  41000/50000  bc_loss: -0.5487
+  step  41500/50000  bc_loss: -0.3893
+  step  42000/50000  bc_loss: -0.5107
+  step  42500/50000  bc_loss: -0.6209
+  step  43000/50000  bc_loss: -0.4679
+  step  43500/50000  bc_loss: -0.6087
+  step  44000/50000  bc_loss: -0.2798
+  step  44500/50000  bc_loss: -0.6877
+  step  45000/50000  bc_loss: -0.6768
+  step  45500/50000  bc_loss: -0.7175
+  step  46000/50000  bc_loss: -0.8792
+  step  46500/50000  bc_loss: -0.4205
+  step  47000/50000  bc_loss: -0.3963
+  step  47500/50000  bc_loss: -0.4422
+  step  48000/50000  bc_loss: -0.7109
+  step  48500/50000  bc_loss: -0.6203
+  step  49000/50000  bc_loss: -0.4653
+  step  49500/50000  bc_loss: -0.3250
+  step  50000/50000  bc_loss: -0.4070
+
+--- preference accuracy on raw (non-OT) pairs ---
+  train: 0.605 overall  (13366 pairs)
+  test:  0.668 overall  (13366 pairs)
+
+--- pAOT loss vs π_ref (FSD violations) ---
+  train: paot_loss 0.6593  violations 5413/13366 (40.5%)  shortfall mean 0.085 max 1.547
+  test: paot_loss 0.6825  violations 5493/13366 (41.1%)  shortfall mean 0.251 max 18.493
+
+--- uAOT loss vs π_ref (FSD violations) ---
+  train: uaot_loss 0.6753  violations 6892/13366 (51.6%)  shortfall mean 0.208 max 0.637
+  test: uaot_loss 0.7374  violations 6838/13366 (51.2%)  shortfall mean 0.458 max 5.710
+
+=== BC Rollouts ===
+  name   steps  obs_steps      reward
+  ----  ------  ---------  ----------
+  1         94          0    -12258.6
+  2         75          0     -8526.5
+  3         75          6     -8226.4
+  4        101         15    -15663.9
+  5         73          2     -8166.8
+  6        101         28    -12118.7
+  7         74          5     -7996.9
+  8         74          3     -8061.1
+  9         72          3     -8074.4
+  10        92          2    -12433.4
+  11        72          3     -8065.1
+  12       101          7    -14752.7
+  13       101         11     -9593.4
+  14        77          4     -8426.2
+  15       101          3    -15579.4
+  16        97          0    -12519.9
+  17       101         16     -9610.2
+  18        72          5     -8142.1
+  19        79          4     -8856.5
+  20        77          3     -8761.3
+  21       101          7    -16091.4
+  22        78          7     -8869.5
+  23        74          0     -8181.6
+  24        72          3     -8266.1
+  25        73          2     -8367.4
+  26        71          2     -8011.6
+  27        71          0     -8193.0
+  28        73          2     -8011.8
+  29        75          7     -8557.6
+  30       101          2    -15225.8
+  31        87          8     -9545.3
+  32        72          1     -8219.2
+  33       101          5    -15791.4
+  34        75          1     -8476.3
+  35        79          2     -8672.7
+  36        80          0     -9137.1
+  37        96          3    -12235.1
+  38        76          1     -8805.3
+  39        85          0     -9391.2
+  40        76          2     -8521.1
+  41        94          0    -12245.2
+  42        92          0    -12109.3
+  43        77          7     -8547.5
+  44        74          3     -8295.2
+  45        95          0    -12541.7
+  46       101         16     -9594.8
+  47        97          0    -12920.3
+  48        76          2     -8538.7
+  49        88         11     -9383.3
+  50        93          2    -12237.0
+
+  Avg reward: -10176.33595075111
+
+results saved → /content/aot-cpl-point-bot/models/BC_190_1

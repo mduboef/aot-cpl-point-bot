@@ -1,0 +1,196 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793831731.251693   77088 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1793831731.323070   77088 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793831734.498119   77088 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+method: cpl_paot  device: cpu
+loaded 13041 preference pairs
+loaded 13041 preference pairs
+/usr/local/lib/python3.13/dist-packages/gym/spaces/box.py:127: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  logger.warn(f"Box bound precision lowered by casting to {self.dtype}")
+reference policy loaded from /content/aot-cpl-point-bot/models/REF_POLICY_215/policy.pt
+tensorboard logdir → /content/aot-cpl-point-bot/models/CPL_PAOT_0.75_215_1/tb
+evaluator: train split has 13041 pairs over 162 unique demos
+evaluator: test split has 13041 pairs over 162 unique demos
+
+--- BC warmup of π_θ ---
+BC dataset: 1734131 (obs, action) pairs
+  step    500/20000  bc_loss: 0.9930
+  step   1000/20000  bc_loss: 0.7907
+  step   1500/20000  bc_loss: 0.7153
+  step   2000/20000  bc_loss: 0.6875
+  step   2500/20000  bc_loss: 0.5528
+  step   3000/20000  bc_loss: 0.3964
+  step   3500/20000  bc_loss: 0.3917
+  step   4000/20000  bc_loss: 0.2991
+  step   4500/20000  bc_loss: 0.2287
+  step   5000/20000  bc_loss: 0.1519
+  step   5500/20000  bc_loss: 0.0798
+  step   6000/20000  bc_loss: 0.0011
+  step   6500/20000  bc_loss: 0.0615
+  step   7000/20000  bc_loss: -0.0964
+  step   7500/20000  bc_loss: -0.0280
+  step   8000/20000  bc_loss: -0.1185
+  step   8500/20000  bc_loss: -0.0958
+  step   9000/20000  bc_loss: -0.2591
+  step   9500/20000  bc_loss: -0.2268
+  step  10000/20000  bc_loss: -0.3843
+  step  10500/20000  bc_loss: -0.4007
+  step  11000/20000  bc_loss: -0.4017
+  step  11500/20000  bc_loss: -0.3044
+  step  12000/20000  bc_loss: -0.5240
+  step  12500/20000  bc_loss: -0.2601
+  step  13000/20000  bc_loss: -0.4613
+  step  13500/20000  bc_loss: -0.2996
+  step  14000/20000  bc_loss: -0.2879
+  step  14500/20000  bc_loss: -0.4045
+  step  15000/20000  bc_loss: -0.2057
+  step  15500/20000  bc_loss: -0.5580
+  step  16000/20000  bc_loss: -0.2640
+  step  16500/20000  bc_loss: -0.5395
+  step  17000/20000  bc_loss: -0.3676
+  step  17500/20000  bc_loss: -0.5867
+  step  18000/20000  bc_loss: -0.5396
+  step  18500/20000  bc_loss: -0.4459
+  step  19000/20000  bc_loss: -0.3460
+  step  19500/20000  bc_loss: -0.3344
+  step  20000/20000  bc_loss: -0.5347
+
+--- CPL pAOT (λ = 0.75) on π_θ ---
+pre-computing reference margins for 13041 pairs...
+  done
+  step    500/30000  paot_loss: 0.5484  accuracy: 0.750
+  step   1000/30000  paot_loss: 0.2121  accuracy: 0.938
+  step   1500/30000  paot_loss: 0.1689  accuracy: 0.969
+  step   2000/30000  paot_loss: 0.7213  accuracy: 0.562
+  step   2500/30000  paot_loss: 0.1060  accuracy: 1.000
+  step   3000/30000  paot_loss: 0.1551  accuracy: 0.906
+  step   3500/30000  paot_loss: 0.5692  accuracy: 0.719
+  step   4000/30000  paot_loss: 0.4153  accuracy: 0.812
+  step   4500/30000  paot_loss: 0.1380  accuracy: 1.000
+  step   5000/30000  paot_loss: 0.2008  accuracy: 0.938
+  step   5500/30000  paot_loss: 0.1419  accuracy: 1.000
+  step   6000/30000  paot_loss: 0.1511  accuracy: 0.969
+  step   6500/30000  paot_loss: 0.1726  accuracy: 0.969
+  step   7000/30000  paot_loss: 0.1009  accuracy: 0.969
+  step   7500/30000  paot_loss: 0.2376  accuracy: 0.906
+  step   8000/30000  paot_loss: 0.0987  accuracy: 1.000
+  step   8500/30000  paot_loss: 0.0443  accuracy: 1.000
+  step   9000/30000  paot_loss: 0.0522  accuracy: 1.000
+  step   9500/30000  paot_loss: 0.0605  accuracy: 1.000
+  step  10000/30000  paot_loss: 0.1644  accuracy: 0.906
+  step  10500/30000  paot_loss: 0.1294  accuracy: 0.969
+  step  11000/30000  paot_loss: 0.5103  accuracy: 0.688
+  step  11500/30000  paot_loss: 0.1366  accuracy: 1.000
+  step  12000/30000  paot_loss: 0.0573  accuracy: 1.000
+  step  12500/30000  paot_loss: 0.0508  accuracy: 1.000
+  step  13000/30000  paot_loss: 0.0407  accuracy: 1.000
+  step  13500/30000  paot_loss: 0.1141  accuracy: 0.969
+  step  14000/30000  paot_loss: 0.2113  accuracy: 0.875
+  step  14500/30000  paot_loss: 0.1217  accuracy: 0.938
+  step  15000/30000  paot_loss: 0.0924  accuracy: 0.969
+  step  15500/30000  paot_loss: 0.1363  accuracy: 0.969
+  step  16000/30000  paot_loss: 0.1058  accuracy: 0.969
+  step  16500/30000  paot_loss: 0.0951  accuracy: 0.969
+  step  17000/30000  paot_loss: 0.1122  accuracy: 1.000
+  step  17500/30000  paot_loss: 0.0094  accuracy: 1.000
+  step  18000/30000  paot_loss: 0.4726  accuracy: 0.812
+  step  18500/30000  paot_loss: 0.0254  accuracy: 1.000
+  step  19000/30000  paot_loss: 0.1774  accuracy: 0.969
+  step  19500/30000  paot_loss: 0.0669  accuracy: 1.000
+  step  20000/30000  paot_loss: 0.0848  accuracy: 0.969
+  step  20500/30000  paot_loss: 0.0485  accuracy: 1.000
+  step  21000/30000  paot_loss: 0.0846  accuracy: 1.000
+  step  21500/30000  paot_loss: 0.3501  accuracy: 0.844
+  step  22000/30000  paot_loss: 0.1779  accuracy: 0.906
+  step  22500/30000  paot_loss: 0.0368  accuracy: 1.000
+  step  23000/30000  paot_loss: 0.1113  accuracy: 0.906
+  step  23500/30000  paot_loss: 0.1195  accuracy: 0.969
+  step  24000/30000  paot_loss: 0.0493  accuracy: 1.000
+  step  24500/30000  paot_loss: 0.3849  accuracy: 0.812
+  step  25000/30000  paot_loss: 0.1082  accuracy: 0.969
+  step  25500/30000  paot_loss: 0.1671  accuracy: 0.969
+  step  26000/30000  paot_loss: 0.0283  accuracy: 1.000
+  step  26500/30000  paot_loss: 0.1468  accuracy: 1.000
+  step  27000/30000  paot_loss: 0.1460  accuracy: 1.000
+  step  27500/30000  paot_loss: 0.0495  accuracy: 1.000
+  step  28000/30000  paot_loss: 0.0508  accuracy: 1.000
+  step  28500/30000  paot_loss: 0.1896  accuracy: 0.875
+  step  29000/30000  paot_loss: 0.1878  accuracy: 1.000
+  step  29500/30000  paot_loss: 0.0526  accuracy: 1.000
+  step  30000/30000  paot_loss: 0.0369  accuracy: 1.000
+
+--- preference accuracy on raw (non-OT) pairs ---
+  train: 0.896 overall  (13041 pairs)
+  test:  0.876 overall  (13041 pairs)
+
+--- pAOT loss vs π_ref (FSD violations) ---
+  train: paot_loss 0.0169  violations 0/13041 (0.0%)  shortfall mean 0.000 max 0.000
+  test: paot_loss 0.0753  violations 128/13041 (1.0%)  shortfall mean 2.787 max 31.067
+
+--- uAOT loss vs π_ref (FSD violations) ---
+  train: uaot_loss 0.0202  violations 0/13041 (0.0%)  shortfall mean 0.000 max 0.000
+  test: uaot_loss 0.0505  violations 0/13041 (0.0%)  shortfall mean 0.000 max 0.000
+
+=== CPL_PAOT Rollouts ===
+  name   steps  obs_steps      reward
+  ----  ------  ---------  ----------
+  1         50         14     -6005.3
+  2         50         12     -6190.9
+  3         71         14     -6568.1
+  4         76         15     -6460.7
+  5         75         11     -6681.8
+  6         54         14     -6348.1
+  7         52         12     -6317.6
+  8         52         14     -6148.3
+  9         69         17     -7083.8
+  10        79         10     -6962.9
+  11        81         13     -6906.3
+  12        72         13     -7623.7
+  13        81         14     -6928.4
+  14        51         15     -6139.5
+  15        47         13     -5654.9
+  16        77         14     -6605.2
+  17        48         13     -5926.8
+  18        52         15     -6110.7
+  19        84         16     -7134.3
+  20        74         20     -7593.3
+  21        80         20     -6815.9
+  22        72         21     -7170.0
+  23        48         14     -5915.0
+  24        56         16     -6576.8
+  25        78         15     -6891.4
+  26        69         14     -7381.6
+  27        79         15     -6853.5
+  28        83         16     -7014.8
+  29        54         14     -6370.4
+  30        50         14     -6103.2
+  31        79         15     -6775.1
+  32        51         15     -5946.7
+  33        81         14     -6942.9
+  34        51         16     -6120.6
+  35        82         19     -6996.1
+  36        50         13     -6140.3
+  37        49         13     -5999.2
+  38        69         15     -7082.9
+  39        69         14     -7242.2
+  40        76         16     -6542.3
+  41        52         14     -6223.4
+  42        75         15     -6394.5
+  43        51         16     -6046.7
+  44        50         13     -6071.6
+  45        50         15     -5974.5
+  46        53         17     -6285.4
+  47        67         16     -6462.7
+  48        82         16     -7040.1
+  49        69         15     -7139.6
+  50        53         14     -6332.7
+
+  Avg reward: -6564.859850223429
+
+results saved → /content/aot-cpl-point-bot/models/CPL_PAOT_0.75_215_1
