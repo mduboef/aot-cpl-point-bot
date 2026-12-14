@@ -1,0 +1,306 @@
+{
+  "seed": 0,
+  "reward": "annotator (data/preferenceGen.reward)",
+  "rollouts": [
+    {
+      "rollout": 0,
+      "steps": 62,
+      "obs_steps": 4,
+      "reward": -8131.700144187368
+    },
+    {
+      "rollout": 1,
+      "steps": 62,
+      "obs_steps": 7,
+      "reward": -8583.18025935831
+    },
+    {
+      "rollout": 2,
+      "steps": 61,
+      "obs_steps": 8,
+      "reward": -8750.782125764412
+    },
+    {
+      "rollout": 3,
+      "steps": 61,
+      "obs_steps": 4,
+      "reward": -8042.000441326391
+    },
+    {
+      "rollout": 4,
+      "steps": 65,
+      "obs_steps": 7,
+      "reward": -9004.5497097626
+    },
+    {
+      "rollout": 5,
+      "steps": 62,
+      "obs_steps": 5,
+      "reward": -8345.984502300067
+    },
+    {
+      "rollout": 6,
+      "steps": 62,
+      "obs_steps": 8,
+      "reward": -8744.941438162201
+    },
+    {
+      "rollout": 7,
+      "steps": 62,
+      "obs_steps": 12,
+      "reward": -9286.416173511789
+    },
+    {
+      "rollout": 8,
+      "steps": 62,
+      "obs_steps": 6,
+      "reward": -8587.033393734731
+    },
+    {
+      "rollout": 9,
+      "steps": 61,
+      "obs_steps": 6,
+      "reward": -8339.517547054707
+    },
+    {
+      "rollout": 10,
+      "steps": 63,
+      "obs_steps": 11,
+      "reward": -9369.09873157392
+    },
+    {
+      "rollout": 11,
+      "steps": 61,
+      "obs_steps": 7,
+      "reward": -8570.834098540046
+    },
+    {
+      "rollout": 12,
+      "steps": 61,
+      "obs_steps": 4,
+      "reward": -8001.113442518494
+    },
+    {
+      "rollout": 13,
+      "steps": 62,
+      "obs_steps": 6,
+      "reward": -8446.866749835368
+    },
+    {
+      "rollout": 14,
+      "steps": 63,
+      "obs_steps": 6,
+      "reward": -8680.945755955268
+    },
+    {
+      "rollout": 15,
+      "steps": 62,
+      "obs_steps": 11,
+      "reward": -9228.5529867955
+    },
+    {
+      "rollout": 16,
+      "steps": 61,
+      "obs_steps": 8,
+      "reward": -8810.032115568545
+    },
+    {
+      "rollout": 17,
+      "steps": 64,
+      "obs_steps": 10,
+      "reward": -9222.508656449678
+    },
+    {
+      "rollout": 18,
+      "steps": 63,
+      "obs_steps": 13,
+      "reward": -9756.123077374865
+    },
+    {
+      "rollout": 19,
+      "steps": 62,
+      "obs_steps": 8,
+      "reward": -8848.897096251649
+    },
+    {
+      "rollout": 20,
+      "steps": 62,
+      "obs_steps": 5,
+      "reward": -8302.224054318638
+    },
+    {
+      "rollout": 21,
+      "steps": 62,
+      "obs_steps": 5,
+      "reward": -8306.280132762182
+    },
+    {
+      "rollout": 22,
+      "steps": 64,
+      "obs_steps": 4,
+      "reward": -8229.579582616763
+    },
+    {
+      "rollout": 23,
+      "steps": 63,
+      "obs_steps": 7,
+      "reward": -8770.86188159245
+    },
+    {
+      "rollout": 24,
+      "steps": 62,
+      "obs_steps": 7,
+      "reward": -8790.397878923133
+    },
+    {
+      "rollout": 25,
+      "steps": 64,
+      "obs_steps": 5,
+      "reward": -8321.070126566141
+    },
+    {
+      "rollout": 26,
+      "steps": 61,
+      "obs_steps": 8,
+      "reward": -8735.29391887113
+    },
+    {
+      "rollout": 27,
+      "steps": 68,
+      "obs_steps": 12,
+      "reward": -9910.928735132851
+    },
+    {
+      "rollout": 28,
+      "steps": 63,
+      "obs_steps": 7,
+      "reward": -8801.305389459301
+    },
+    {
+      "rollout": 29,
+      "steps": 61,
+      "obs_steps": 8,
+      "reward": -8795.52999769205
+    },
+    {
+      "rollout": 30,
+      "steps": 61,
+      "obs_steps": 5,
+      "reward": -8196.058204732146
+    },
+    {
+      "rollout": 31,
+      "steps": 60,
+      "obs_steps": 7,
+      "reward": -8519.125510043918
+    },
+    {
+      "rollout": 32,
+      "steps": 61,
+      "obs_steps": 6,
+      "reward": -8463.569347079465
+    },
+    {
+      "rollout": 33,
+      "steps": 63,
+      "obs_steps": 6,
+      "reward": -8668.68398675017
+    },
+    {
+      "rollout": 34,
+      "steps": 61,
+      "obs_steps": 7,
+      "reward": -8547.472639191983
+    },
+    {
+      "rollout": 35,
+      "steps": 60,
+      "obs_steps": 8,
+      "reward": -8629.388186801894
+    },
+    {
+      "rollout": 36,
+      "steps": 62,
+      "obs_steps": 4,
+      "reward": -8042.024330915644
+    },
+    {
+      "rollout": 37,
+      "steps": 63,
+      "obs_steps": 5,
+      "reward": -8536.370473790026
+    },
+    {
+      "rollout": 38,
+      "steps": 63,
+      "obs_steps": 5,
+      "reward": -8449.514912755974
+    },
+    {
+      "rollout": 39,
+      "steps": 65,
+      "obs_steps": 6,
+      "reward": -8560.369101856386
+    },
+    {
+      "rollout": 40,
+      "steps": 63,
+      "obs_steps": 5,
+      "reward": -8287.237955435568
+    },
+    {
+      "rollout": 41,
+      "steps": 61,
+      "obs_steps": 4,
+      "reward": -8150.715711024077
+    },
+    {
+      "rollout": 42,
+      "steps": 63,
+      "obs_steps": 9,
+      "reward": -8893.387670883323
+    },
+    {
+      "rollout": 43,
+      "steps": 61,
+      "obs_steps": 10,
+      "reward": -9037.111538292349
+    },
+    {
+      "rollout": 44,
+      "steps": 62,
+      "obs_steps": 7,
+      "reward": -8599.401503439121
+    },
+    {
+      "rollout": 45,
+      "steps": 61,
+      "obs_steps": 9,
+      "reward": -9051.548255328595
+    },
+    {
+      "rollout": 46,
+      "steps": 60,
+      "obs_steps": 6,
+      "reward": -8402.009010192247
+    },
+    {
+      "rollout": 47,
+      "steps": 63,
+      "obs_steps": 6,
+      "reward": -8403.078040158085
+    },
+    {
+      "rollout": 48,
+      "steps": 61,
+      "obs_steps": 7,
+      "reward": -8553.519237313518
+    },
+    {
+      "rollout": 49,
+      "steps": 64,
+      "obs_steps": 6,
+      "reward": -8752.687627283609
+    }
+  ]
+}

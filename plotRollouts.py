@@ -5,7 +5,9 @@ import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
 
-from env.pointbot_const import OBSTACLE, MODE, GOAL_STATE, START_POS, END_POS, COLLISION_COST
+from env.pointbot_const import OBSTACLE, MODE, START_POS, END_POS
+from env.pointbot import trajectoryFeature
+from data.preferenceGen import reward as annotatorReward
 
 
 # returns the key prefix to keep for one pkl; Bad demos are dropped
@@ -45,17 +47,15 @@ def trimStates(states, actions):
 
 
 def computeStats(states, actions):
-	# returns (num_steps, obs_timesteps, cumulative_reward)
+	# returns (num_steps, obs_timesteps, annotator_reward)
+	# the reward is the annotator's (data/preferenceGen.reward), computed from the same feature the
+	# env records for demos, so rollouts and demos are scored identically. (it used to be the env's
+	# step cost, which has COLLISION_COST = 0 and so never charged rollouts for grey steps.)
 	T = len(actions) + 1
 	trimmed = states[:T]
 	obstacle = OBSTACLE[MODE]
 	obsSteps = sum(1 for s in trimmed if obstacle.in_obs((s[0], s[2]), 0))
-	cumReward = sum(
-		# s[:4] drops the in_grey flag (if present) so this matches the env's 4D step cost
-		-(np.linalg.norm(np.subtract(GOAL_STATE, s[:4])) + COLLISION_COST * obstacle(s))
-		for s in trimmed[:-1]  # T-1 rewards, one per action step
-	)
-	return T, obsSteps, cumReward
+	return T, obsSteps, annotatorReward(trajectoryFeature(states, actions))
 
 
 def drawObstacles(ax):
