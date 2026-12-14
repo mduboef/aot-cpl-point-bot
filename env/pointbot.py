@@ -25,6 +25,28 @@ def addGreyFlag(states):
 	return np.concatenate([flat, inGrey[:, None]], axis=1).reshape(*states.shape[:-1], OBS_DIM)
 
 
+# trajectoryFeature
+# Rebuilds the annotator feature [grey_steps, white_steps, cumulative_dist] of a trajectory from
+# its states, exactly as PointBot accumulates it during an episode: reset() seeds it with
+# [0, 1, dist(s_0)], then step() calls augmentFeature on each pre-step state s_0 .. s_{T-1}.
+# So demos (whose stored feature came from the env) and policy rollouts get the same feature,
+# and data.preferenceGen.reward(feature) scores both the same way.
+# states: (>= T+1, 4) raw or (>= T+1, 5) flagged; T = len(actions).
+def trajectoryFeature(states, actions):
+	states = np.asarray(states, dtype=float)[:len(actions)]
+	blocks = OBSTACLE[MODE].obs
+	end = np.array(END_POS, dtype=float)
+	feature = [0, 1, float(np.linalg.norm(end - states[0, [0, 2]]))]
+	for s in states:
+		point = (s[0], s[2])
+		nIn = sum(1 for b in blocks if b.in_obs(point, 0))
+		feature[0] += nIn
+		if nIn == 0:
+			feature[1] += 1
+		feature[2] += float(np.linalg.norm(end - s[[0, 2]]))
+	return feature
+
+
 def processAction(a):
 	return np.clip(a, -MAX_FORCE, MAX_FORCE)
 
